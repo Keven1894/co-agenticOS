@@ -179,9 +179,20 @@ What type of project are you working on?
 │  └─ Use: financial-analysis/
 │     Examples: Tax processing, risk analysis, audit systems
 │
+├─ Geospatial data or analysis?
+│  └─ Use: gis/
+│
+├─ Repositories, research data, FAIR publication?
+│  └─ Use: digital-libraries/
+│
+├─ Figures and presentations?
+│  └─ Use: scientific-visualization/ (skeleton)
+│
+├─ Practices every team shares (notices, stakeholder updates)?
+│  └─ Use: general/
+│
 ├─ General Software Development?
-│  └─ Use: software-development/
-│     Examples: Web apps, APIs, mobile apps
+│  └─ No pack here: software-engineering skills live in the AgentLoom general skill set
 │
 └─ Multiple Domains?
    └─ Use: Cross-domain patterns from ../examples/
