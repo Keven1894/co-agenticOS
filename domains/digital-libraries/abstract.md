@@ -4,7 +4,7 @@
 **Created by:** Extracted from DIVA (Dataverse Intelligent Virtual Assistant) operational experience  
 **Date:** November 12, 2025  
 **Status:** Production-validated (3+ months)  
-**Evidence Quality:** Excellent
+**Evidence Quality:** One production instance (DIVA); figures are the operating team's own reports, not independently measured
 
 ---
 
@@ -141,14 +141,14 @@
 
 ## 🎯 Success Metrics
 
-### Quantitative Evidence (DIVA Validation)
+### Reported Figures (DIVA, self-reported by the operating team)
 
 | Metric | Result | Significance |
 |--------|--------|--------------|
 | **Operational Duration** | 3+ months | Long-term stability |
 | **Rule Consistency** | 100% | Perfect adherence |
 | **Deployment Success** | 100% (50+) | Reliability |
-| **Security Incidents** | 0 | Safety validated |
+| **Security Incidents** | 0 reported | None reported |
 | **Team Satisfaction** | 9.2/10 | High acceptance |
 | **Documentation Quality** | 95% (A grade) | Excellence |
 | **Token Efficiency** | 87% reduction | Scalability |

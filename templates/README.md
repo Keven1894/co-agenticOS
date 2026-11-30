@@ -12,8 +12,12 @@ templates/
 ├── rule-template.md     ← Template for creating new rules
 ├── PLAN.md              ← Daily planning template
 ├── ADR.md               ← Architecture Decision Record template
-└── Summary.md           ← Daily summary template
+├── Summary.md           ← Daily summary template
+└── domain-pack/         ← Template for a new domain pack (governance, skills, rubrics)
 ```
+
+For a new field, start from [`domain-pack/`](domain-pack/README.md): it explains what a pack contains,
+how to decide whether something belongs in it, and the checklist before publishing.
 
 ---
 
@@ -145,6 +149,7 @@ templates/
 | **PLAN.md** | Start | Daily | Developer | High (planning) |
 | **ADR.md** | Decision | As needed | Architect | Medium (analysis) |
 | **Summary.md** | End | Daily | Developer | High (documentation) |
+| **domain-pack/** | Setup | Once per field | Domain lead | High (drafting from harvested material) |
 
 ---
 

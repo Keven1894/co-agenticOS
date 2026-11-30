@@ -4,7 +4,7 @@
 **Domain:** Digital Libraries & Institutional Repositories  
 **Source:** DIVA operational experience (3+ months production)  
 **Date:** November 12, 2025  
-**Evidence Quality:** Excellent (100% adherence validated)
+**Evidence Quality:** One production instance (DIVA); figures are the operating team's own reports, not independently measured
 
 ---
 

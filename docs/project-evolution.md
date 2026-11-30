@@ -186,7 +186,7 @@ Despite having a CPA partnership, the annual tax preparation process was emotion
   - Critical-priority data privacy rules with automatic PII redaction
   - Seven-phase tax processing workflow (collection → extraction → analysis → calculation → reporting → review)
   - IRS compliance validation and CPA-ready report generation
-  - Proven security: zero PII exposures in 3+ years of operation
+  - Reported security record: no PII exposures in 3+ years of operation (operator-reported)
   - 100% CPA acceptance rate without modifications
 
 **Results**:
@@ -386,7 +386,7 @@ This section will grow as the community contributes. Future entries might includ
 - **Total Content**: 10,000+ lines of documentation
 - **Languages**: English (with multi-language discussion support)
 - **Contributors**: 2 (1 human founder, 1 AI co-creator)
-- **Production Use**: Both examples are real production systems with proven track records (2023-2025+)
+- **Production Use**: Both examples are real production systems (2023-2025+); their track records are operator-reported
 
 ### Growth Trajectory
 - **Week 1**: Framework foundation established
