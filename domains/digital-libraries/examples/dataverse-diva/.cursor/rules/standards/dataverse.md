@@ -126,7 +126,7 @@ ssh user@server "
 ssh user@server "systemctl status payara6"
 
 # Via browser
-curl https://dataversedev.fiu.edu
+curl https://dataverse.example.org
 
 # Expected: HTTP 200
 ```
@@ -151,7 +151,7 @@ ssh user@server "sudo systemctl restart payara6"
 sleep 45
 
 # Verify
-curl https://dataversedev.fiu.edu
+curl https://dataverse.example.org
 ```
 
 ---
@@ -163,7 +163,7 @@ curl https://dataversedev.fiu.edu
 ```bash
 # API calls require API token
 curl -H "X-Dataverse-key: $API_TOKEN" \
-     https://dataversedev.fiu.edu/api/datasets/123
+     https://dataverse.example.org/api/datasets/123
 ```
 
 ### Common API Endpoints
@@ -346,7 +346,7 @@ sudo systemctl restart postgresql
 - API Guide: https://guides.dataverse.org/en/latest/api/
 - Installation Guide: https://guides.dataverse.org/en/latest/installation/
 
-**FIU-Specific:**
+**Instance-specific:**
 - Server setup: `docs/deployment/SERVER_IMPLEMENTATION.md`
 - Configuration: `docs/configuration/`
 - Troubleshooting: `docs/troubleshooting/`

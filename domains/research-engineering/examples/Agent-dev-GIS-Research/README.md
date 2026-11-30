@@ -1,4 +1,6 @@
-# FIU GIS Agent Platform - Cursor AI Rules
+# GIS Agent Platform (university research lab) - Cursor AI Rules
+
+> **About the figures in this example.** Numbers such as "100% consistency", "zero incidents" or "80% time reduction" are the operating team's own reports. They were not measured under a published evaluation, so read them as illustrations, not proof. co-agenticOS asks that every claim say what kind of evidence backs it ([evidence class principle](../../../../core/governance/README.md)).
 
 ## 🎯 Quick Reference
 
@@ -63,4 +65,4 @@ For comprehensive rule details, see `rules/README.md` in this directory.
 
 ---
 
-*This configuration ensures consistent, high-quality development practices across the entire FIU GIS Agent Platform project.*
+*This configuration ensures consistent, high-quality development practices across the entire GIS Agent Platform project.*

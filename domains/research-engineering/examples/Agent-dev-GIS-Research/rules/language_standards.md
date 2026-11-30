@@ -1,6 +1,6 @@
 ---
 title: "Language Standards and Communication Rules"
-description: "Language requirements for discussions and documentation in the FIU GIS Agent Platform"
+description: "Language requirements for discussions and documentation in the GIS Agent Platform"
 version: "1.0.0"
 last_updated: "2025-01-25"
 scope: "communication"

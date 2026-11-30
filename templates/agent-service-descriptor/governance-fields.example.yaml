@@ -1,0 +1,62 @@
+# Example: governance fields for a read-only data-discovery service.
+# Field definitions: README.md in this folder.
+# Instance values are placeholders (<...>); never put credentials here.
+
+service: <data-discovery-service>
+version: 0.1.0
+
+tasks:
+  - id: fair_summary
+    description: Assess a dataset's metadata against the FAIR sub-principles.
+    effect_class: read_only
+    supervision_level: automated            # it changes nothing; a curator reads the report
+    evidence_class:
+      exact_checks: exact                   # identifier present, licence present, required fields
+      heuristic_scores: uncalibrated        # becomes "calibrated" once compared with a curator's ratings
+    release_boundary:
+      audience: public
+      publishable: true
+      doi_eligible: false                   # a report about a dataset, not a dataset
+      claims: "May show where metadata fall short. May not be cited as a quality certification."
+    human_gates: []                          # read-only; nothing to approve
+    provenance_and_reproducibility:
+      provenance: {supported: true, description: "Report names the metadata record and the version read."}
+      reproducibility: {supported: true, description: "Pure function of the input metadata; same input, same report."}
+      validation: {supported: false, description: "Heuristic scores not yet calibrated against curator ratings."}
+
+  - id: search_objects
+    description: Search stored datasets by name and metadata.
+    effect_class: read_only
+    supervision_level: automated
+    evidence_class:
+      results: exact                        # objects listed are the objects stored
+    release_boundary:
+      audience: partners
+      publishable: false
+      doi_eligible: false
+      claims: "Lists what exists; says nothing about fitness for use."
+    credentials:
+      required: true
+      env_var: <OBJECT_STORE_TOKEN>          # the caller sets this; the value is never published
+    human_gates: []
+    provenance_and_reproducibility:
+      provenance: {supported: true, description: "Each result carries its storage path and last-modified time."}
+      reproducibility: {supported: false, description: "The store changes as data are added."}
+      validation: {supported: true, description: "Results are read from the store, not from an index copy."}
+
+data_sensitivity:
+  - category: protected-species and cultural-site locations
+    rule: "Never returned as exact geometry."
+  - category: provider-restricted raw data
+    rule: "Not listed to callers outside the team."
+
+source_authority:
+  - {source: object store, authority: live_state}
+  - {source: dataset catalog metadata, authority: canon}
+
+on_failure:
+  object_store: authority                    # unreachable -> refuse, never guess
+  fair_scorer: advisor                       # unavailable -> say the score is missing
+
+# Excluded on purpose: tasks that mint download credentials, send messages or write
+# records. Each would be effect_class external_effect or internal_write and need a human gate.

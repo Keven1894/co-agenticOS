@@ -4,7 +4,7 @@
 **Domain:** Digital Libraries & Institutional Repositories  
 **Source:** DIVA operational experience (3+ months production)  
 **Date:** November 12, 2025  
-**Evidence Quality:** Excellent (100% consistency validated)
+**Evidence Quality:** One production instance; the figures in this document are the operating team's own reports, not independently measured
 
 ---
 
@@ -295,7 +295,7 @@ You MUST follow all rules in .cursor/rules/
 
 **Novel Aspects:**
 1. **Rules-as-Memory Paradigm**: Using rule systems as persistent agent memory (not just configuration)
-2. **100% Consistency**: Perfect procedural adherence across 50+ sessions
+2. **Consistency** (self-reported): procedures followed across 50+ sessions
 3. **Zero Fine-Tuning**: Institutional knowledge without model retraining
 4. **Production Validation**: 3+ months real operational evidence
 
@@ -360,9 +360,9 @@ Result: 42.3% accuracy on implicit/relationship questions (DIVA testing)
 
 **Example Failure:**
 ```
-Document: "Production uses localhost. Legacy mentions dpantherdb04temp."
+Document: "Production uses localhost. Legacy mentions legacy-db-host."
 Question: "What database does production use?"
-Traditional RAG Answer: "dpantherdb04temp" ❌ WRONG (mentioned but not used)
+Traditional RAG Answer: "legacy-db-host" ❌ WRONG (mentioned but not used)
 ```
 
 **Why It Fails:**
@@ -386,8 +386,8 @@ Result: 65.4% accuracy on implicit questions (+23% improvement)
 ```json
 Schema: {
   "criticalFacts": [
-    "⚠️ CRITICAL: Production uses localhost, NOT dpantherdb04temp",
-    "⚠️ dpantherdb04temp is legacy/deprecated"
+    "⚠️ CRITICAL: Production uses localhost, NOT legacy-db-host",
+    "⚠️ legacy-db-host is legacy/deprecated"
   ]
 }
 
@@ -473,7 +473,7 @@ Schema-Enhanced Answer: "localhost" ✅ CORRECT
   
   "criticalFacts": [
     "⚠️ CRITICAL: Both prod and dev use localhost, NOT a remote server",
-    "⚠️ CRITICAL: dpantherdb04temp is mentioned but DEPRECATED",
+    "⚠️ CRITICAL: legacy-db-host is mentioned but DEPRECATED",
     "⚠️ CRITICAL: DB_PASSWORD_OLD is deprecated, use DB_PASSWORD"
   ],
   
@@ -541,7 +541,7 @@ Answer based on the schema context and critical facts above.
 **Specific Examples:**
 
 **Question:** "What database does production use?"
-- Without schema: "dpantherdb04temp" ❌ (40% got wrong)
+- Without schema: "legacy-db-host" ❌ (40% got wrong)
 - With schema: "localhost" ✅ (100% got correct)
 
 **Question:** "How do production and dev databases relate?"

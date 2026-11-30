@@ -11,6 +11,9 @@
 core/
 ├── manifesto/                    ← Cultural foundation
 │   └── 00-principles.md          ← Seven core principles
+├── governance/                   ← Governance principles every domain inherits
+│   ├── README.md                 ← Index and how to read the status lines
+│   └── 01-…05-*.md               ← One file per principle
 ├── workflow/                     ← Universal processes
 │   ├── agentic-development-loop.md  ← 4-phase development process
 │   └── cursor-rules.md           ← Cursor IDE configuration
@@ -35,6 +38,22 @@ core/
   7. Decentralized Self-Regulation Over Top-Down Control
 
 **When to use**: Understanding co-agenticOS philosophy, establishing project culture, making ethical decisions
+
+---
+
+### 1b. Governance Principles (`governance/`)
+**The checkable rules behind the culture.** Every domain pack inherits them and decides where they apply.
+
+- **[README.md](governance/README.md)** - Index, and how to read each principle's status line
+  1. [Accountable human gate](governance/01-accountable-human-gate.md)
+  2. [Evidence class](governance/02-evidence-class.md)
+  3. [Supervision level](governance/03-supervision-level.md)
+  4. [Fail direction follows recoverability](governance/04-fail-direction.md)
+  5. [Source authority](governance/05-source-authority.md)
+
+Each is published as rule + reason + one reference implementation + an honest status line. None is yet confirmed by an independent implementation, and each says so.
+
+**When to use**: Deciding where a person must approve, what evidence may block or approve, how closely to supervise an agent, how a component should fail, and which source wins when sources disagree
 
 ---
 
@@ -164,7 +183,7 @@ Core rules are **abstract** - they define universal principles that are **instan
 - **Operational**: 50% (Needs deployment patterns)
 
 ### Stability
-- **Manifesto**: Stable (v1.1.0 with 7 principles)
+- **Manifesto**: Stable (v1.2.0 with 7 principles)
 - **Workflow**: Stable (4-phase loop established)
 - **AI Routing**: Evolving (as AI models advance)
 - **Cursor Rules**: Evolving (as IDE features change)

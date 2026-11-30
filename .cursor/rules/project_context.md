@@ -64,7 +64,7 @@ Step 1: Agent works on real tasks (e.g., DIVA for 3 months)
     ↓
 Step 2: Manager agent extracts experiences
     ↓
-Step 3: Loads into inputRAW/ folder (D:\projects\Agentic-AI-Research-Roadmap-gitlab\archives\inputRAW\)
+Step 3: Loads into inputRAW/ folder (`archives/inputRAW/` in the maintainers' research archive)
     ↓
 Step 4: Experiences converted to domain rules (co-agenticOS)
     ↓
@@ -90,7 +90,7 @@ EVOLUTION CONTINUES ↻
 **GIS Agent Platform:**
 - NOT: "Template for GIS projects"
 - IS: "Agent's learning journey breaking knowledge loss cycle"
-- Context: FIU GIS research, ~2 weeks dev, vector DB + PostgreSQL
+- Context: academic GIS research, ~2 weeks dev, vector DB + PostgreSQL
 
 **Personal Tax Assistant:**
 - NOT: "Tax workflow template"
@@ -100,7 +100,7 @@ EVOLUTION CONTINUES ↻
 **DIVA (Dataverse):**
 - NOT: "Digital library template"
 - IS: "3-month operational experience in institutional repositories"
-- Innovation: Institutional memory system, 100% consistency, 87% token efficiency
+- Innovation: Institutional memory system (self-reported: 100% consistency, 87% token efficiency)
 
 **These are agent memoirs, not documentation templates.**
 
@@ -288,7 +288,7 @@ EVOLUTION CONTINUES ↻
 - 30-minute validation test
 - Proves knowledge transfer works
 
-**Evidence:**
+**Evidence** (self-reported by the DIVA team, not independently measured):
 - 3+ months production (DIVA)
 - 100% consistency
 - 9.2/10 satisfaction
@@ -360,13 +360,11 @@ EVOLUTION CONTINUES ↻
 
 **Contact:**
 - Email: keven1894@gmail.com
-- Email (FIU): bguan@fiu.edu
 - LinkedIn: https://www.linkedin.com/in/boyuan-keven-guan/
 
 **Roles:**
 - Creator of co-agenticOS
 - Creator of Agentic-AI Engineering Framework
-- FIU Library & GIS Center
 - PhD-level researcher and practitioner
 
 **Current focus:**

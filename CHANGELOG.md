@@ -8,7 +8,31 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Added
+## [1.1.0] - 2026-11-30
+
+### 2026 framework update
+
+#### Added
+- **Governance principles** (`core/governance/`): accountable human gate, evidence class, supervision
+  level, fail direction follows recoverability, source authority. Each has one reference
+  implementation and a status line on two scales (independence B0–B3, portability P0–P2).
+- **Domain packs**: template (`templates/domain-pack/`); new `gis` and `general` packs; research data
+  management and FAIR publication added to `digital-libraries`; `scientific-visualization` skeleton.
+- **Agent service descriptor governance fields** (`templates/agent-service-descriptor/`).
+
+#### Changed
+- **Manifesto 1.2.0**: Principle 3 is "reversible, or gated if not"; Principle 7 adds that culture sets
+  the norms and checks that can fail enforce them.
+- **Governance philosophy**: four supervision levels replace "human oversight at every step";
+  cultural enforcement is no longer presented as sufficient on its own.
+- Unmeasured figures ("100% consistency", "zero incidents") are labelled as operators' self-reports.
+- README, roadmap and project structure describe the folders that exist.
+
+#### Removed
+- Institution names, host names, institutional email addresses and a placeholder database
+  credential from examples and documentation (the credential was never in use).
+
+### Added (2025–June 2026)
 - **Ecosystem Integration**: Full integration with Agentic-AI Engineering Framework
   - Framework DOI badges and references (10.5281/zenodo.14279004)
   - Ecosystem Integration Guide (docs/ecosystem-integration.md)
@@ -47,7 +71,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Domain abstract and core principles
   - Data processing rule
   - Project management rule
-  - **Complete GIS Agent Platform reference implementation** (FIU GIS research project)
+  - **Complete GIS Agent Platform reference implementation** (an academic GIS research group)
     - Modular rule system with priority management
     - Four-phase documentation lifecycle
     - Environment management and security

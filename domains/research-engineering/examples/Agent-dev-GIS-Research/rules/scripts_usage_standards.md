@@ -1,6 +1,6 @@
 ---
 title: "Scripts Usage Standards"
-description: "Standards for using FIU GIS Agent Platform scripts and tools"
+description: "Standards for using GIS Agent Platform scripts and tools"
 version: "1.0.0"
 last_updated: "2025-01-25"
 scope: "scripts"
@@ -12,7 +12,7 @@ tags: ["scripts", "tools", "cli", "automation", "development"]
 
 ## 🎯 Overview
 
-The FIU GIS Agent Platform uses a unified script system with reusable tools and CLI interfaces.
+The GIS Agent Platform uses a unified script system with reusable tools and CLI interfaces.
 
 ## 📁 Script Organization
 

@@ -55,8 +55,8 @@ Guan, B. K. (2025). Agentic-AI Engineering: A Structured Framework for Context M
     Documentation Standards, and Intelligent Retrieval in LLM-Powered Systems (Version 1.0.0). 
     Zenodo. https://doi.org/10.5281/zenodo.14279004
 
-Guan, B. K. (2025). co-agenticOS: The Culture of AI-Involved Software Engineering 
-    (Version 1.0.0) [Software framework]. GitHub. 
+Guan, B. K. (2026). co-agenticOS: The Culture of AI-Involved Software Engineering 
+    (Version 1.1.0) [Software framework]. GitHub. 
     https://github.com/Keven1894/co-agenticOS
 ```
 
@@ -64,26 +64,26 @@ Guan, B. K. (2025). co-agenticOS: The Culture of AI-Involved Software Engineerin
 
 ### APA (7th Edition)
 ```
-Guan, B. K. (2025). co-agenticOS: The Culture of AI-Involved Software Engineering 
-    (Version 1.0.0) [Software framework]. Implementation of Agentic-AI Engineering Framework. 
+Guan, B. K. (2026). co-agenticOS: The Culture of AI-Involved Software Engineering 
+    (Version 1.1.0) [Software framework]. Implementation of Agentic-AI Engineering Framework. 
     GitHub. https://github.com/Keven1894/co-agenticOS
 ```
 
 ### IEEE
 ```
 B. K. Guan, "co-agenticOS: The Culture of AI-Involved Software Engineering," 
-    GitHub repository, 2025. [Online]. Available: https://github.com/Keven1894/co-agenticOS
+    GitHub repository, 2026. [Online]. Available: https://github.com/Keven1894/co-agenticOS
 ```
 
 ### MLA (9th Edition)
 ```
 Guan, Boyuan Keven. co-agenticOS: The Culture of AI-Involved Software Engineering. 
-    Version 1.0.0, GitHub, 2025, github.com/Keven1894/co-agenticOS.
+    Version 1.1.0, GitHub, 2026, github.com/Keven1894/co-agenticOS.
 ```
 
 ### Chicago (17th Edition)
 ```
-Guan, Boyuan Keven. 2025. "co-agenticOS: The Culture of AI-Involved Software Engineering." 
+Guan, Boyuan Keven. 2026. "co-agenticOS: The Culture of AI-Involved Software Engineering." 
     GitHub. https://github.com/Keven1894/co-agenticOS.
 ```
 
@@ -92,11 +92,11 @@ Guan, Boyuan Keven. 2025. "co-agenticOS: The Culture of AI-Involved Software Eng
 @software{guan2025coagentios,
   author = {Guan, Boyuan Keven},
   title = {co-agenticOS: The Culture of AI-Involved Software Engineering},
-  year = {2025},
+  year = {2026},
   publisher = {GitHub},
   journal = {GitHub repository},
   howpublished = {\url{https://github.com/Keven1894/co-agenticOS}},
-  version = {1.0.0},
+  version = {1.1.0},
   note = {A Rule \& Template Framework for human-AI collaboration in software development}
 }
 ```
@@ -107,29 +107,29 @@ Guan, Boyuan Keven. 2025. "co-agenticOS: The Culture of AI-Involved Software Eng
 
 ### Citing the Manifesto
 ```
-Guan, B. K. (2025). The co-agenticOS Manifesto: The Culture of AI-Involved 
-    Software Engineering. In co-agenticOS (Version 1.0.0). GitHub. 
+Guan, B. K. (2026). The co-agenticOS Manifesto: The Culture of AI-Involved 
+    Software Engineering. In co-agenticOS (Version 1.1.0). GitHub. 
     https://github.com/Keven1894/co-agenticOS/blob/main/core/manifesto/00-principles.md
 ```
 
 ### Citing Specific Domain Rules
 ```
-Guan, B. K. (2025). Research Engineering Domain Rules. In co-agenticOS 
-    (Version 1.0.0). GitHub. 
+Guan, B. K. (2026). Research Engineering Domain Rules. In co-agenticOS 
+    (Version 1.1.0). GitHub. 
     https://github.com/Keven1894/co-agenticOS/blob/main/domains/research-engineering/
 ```
 
 ### Citing the GIS Agent Platform Example
 ```
-Guan, B. K. (2025). GIS Agent Platform: A reference implementation for research 
-    engineering workflows. In co-agenticOS (Version 1.0.0). GitHub. 
+Guan, B. K. (2026). GIS Agent Platform: A reference implementation for research 
+    engineering workflows. In co-agenticOS (Version 1.1.0). GitHub. 
     https://github.com/Keven1894/co-agenticOS/tree/main/domains/research-engineering/examples/Agent-dev-GIS-Research
 ```
 
 ### Citing the Personal Tax Assistant Example
 ```
-Guan, B. K. (2025). Personal Tax Assistant: AI-powered tax processing with PII 
-    protection. In co-agenticOS (Version 1.0.0). GitHub. 
+Guan, B. K. (2026). Personal Tax Assistant: AI-powered tax processing with PII 
+    protection. In co-agenticOS (Version 1.1.0). GitHub. 
     https://github.com/Keven1894/co-agenticOS/tree/main/domains/financial-analysis/examples/Personal-Tax-Assistant
 ```
 
@@ -268,7 +268,7 @@ collaboration requires...
 ### End Reference
 ```
 References:
-Guan, B. K. (2025). co-agenticOS: The Culture of AI-Involved Software Engineering. 
+Guan, B. K. (2026). co-agenticOS: The Culture of AI-Involved Software Engineering. 
     GitHub. https://github.com/Keven1894/co-agenticOS
 ```
 
@@ -303,7 +303,7 @@ quality of software is determined as much by collaboration culture as by code qu
 
 ### Reference List Entry
 ```
-Guan, B. K. (2025). co-agenticOS: The Culture of AI-Involved Software Engineering 
+Guan, B. K. (2026). co-agenticOS: The Culture of AI-Involved Software Engineering 
     [Software framework]. Retrieved from https://github.com/Keven1894/co-agenticOS
 ```
 
@@ -320,7 +320,7 @@ in software engineering contexts.
 
 ### Bibliography Entry
 ```
-Guan, Boyuan Keven. 2025. "co-agenticOS: The Culture of AI-Involved Software 
+Guan, Boyuan Keven. 2026. "co-agenticOS: The Culture of AI-Involved Software 
     Engineering." Software Framework. GitHub. 
     https://github.com/Keven1894/co-agenticOS.
 ```
@@ -364,7 +364,7 @@ A complete citation should include:
 - **Author**: Boyuan (Keven) Guan
 - **Year**: 2025
 - **Title**: co-agenticOS: The Culture of AI-Involved Software Engineering
-- **Version**: 1.0.0 (or current version)
+- **Version**: 1.1.0 (or current version)
 - **Publisher**: GitHub
 - **URL**: https://github.com/Keven1894/co-agenticOS
 - **License**: MIT License
@@ -394,7 +394,7 @@ For enhanced recognition:
 This work implements the co-agenticOS framework (Guan, 2025), specifically 
 applying the [domain] rules and [specific component] to [your application].
 
-Citation: Guan, B. K. (2025). co-agenticOS: The Culture of AI-Involved 
+Citation: Guan, B. K. (2026). co-agenticOS: The Culture of AI-Involved 
 Software Engineering. GitHub. https://github.com/Keven1894/co-agenticOS
 ```
 
@@ -619,7 +619,6 @@ If you create derivative works based on co-agenticOS:
 
 ### Author Information
 - **Name**: Boyuan (Keven) Guan
-- **Affiliation**: Florida International University (FIU)
 - **Email**: keven1894@gmail.com
 - **LinkedIn**: https://www.linkedin.com/in/boyuan-keven-guan/
 - **GitHub**: https://github.com/Keven1894

@@ -1,6 +1,8 @@
 # Bounded Autonomy Framework
 **Workflow Rule - Tier 0 (Always Loaded) - CRITICAL**
 
+> **Framework note (2026).** These four levels are DIVA's own, set per kind of action. The co-agenticOS core now states supervision levels per agent, task and environment, moved by evidence rather than elapsed time. [Supervision level](../../../../../../../core/governance/03-supervision-level.md) maps DIVA's levels onto that vocabulary.
+
 ---
 
 ## 🎯 Four-Level Authority System

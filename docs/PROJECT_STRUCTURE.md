@@ -18,50 +18,47 @@ co-agenticOS implements the **execution and governance layer** of the Agentic-AI
 
 ## 🏗️ Core Four-Layer Architecture
 
-co-agenticOS follows a clear architectural philosophy with four distinct layers:
+co-agenticOS has four layers:
 
 ```
 co-agenticOS/
-├── core/                         ← Abstract Rules (Domain-independent)
-│   ├── manifesto/                ← Core culture & behavior principles
-│   ├── workflow/                 ← Universal agentic processes
-│   ├── ai-routing/               ← AI model allocation rules
-│   └── standards/                ← Universal quality standards
+├── core/                         ← Abstract rules (every field)
+│   ├── manifesto/                ← Culture: seven principles
+│   ├── governance/               ← Five governance principles, with status lines
+│   ├── workflow/                 ← The agentic development loop; IDE rules
+│   └── ai-routing/               ← AI model allocation patterns
 │
-├── domains/                      ← Instance Rules (Domain-specific)
-│   ├── research-engineering/     ← Research engineering rules
-│   ├── software-development/     ← Software development rules
-│   └── financial-analysis/       ← Financial analysis rules
+├── domains/                      ← Domain packs (one field each)
+│   ├── gis/  digital-libraries/  scientific-visualization/  general/
+│   └── research-engineering/  financial-analysis/   (original domains)
 │
-├── templates/                    ← Structural scaffolds
-│   ├── rule-template.md          ← Template for writing rules
-│   ├── plan-template.md          ← Planning templates
-│   └── reflection-template.md    ← Reflection templates
+├── templates/                    ← Scaffolds
+│   ├── domain-pack/              ← Start a new domain pack
+│   ├── agent-service-descriptor/ ← Governance fields for an agent offered as a service
+│   └── rule-template.md, PLAN.md, ADR.md, Summary.md
 │
-└── examples/                     ← Real-world demonstrations
-    ├── example-data-rule.md      ← Data processing example
-    └── example-ai-routing.md     ← AI routing example
+└── examples/                     ← Cross-domain integration example
 ```
 
 ### Layer 1: Core (Abstract Rules)
-- **Purpose:** Universal, domain-independent principles and processes
-- **Content:** Manifesto, workflows, AI routing, standards
-- **Impact:** Provides foundation for all domain-specific rules
+- **Purpose:** What holds in every field
+- **Content:** the manifesto (culture), the governance principles (checkable rules with evidence
+  status), the development loop, AI routing
 
-### Layer 2: Domains (Instance Rules)  
-- **Purpose:** Domain-specific implementations of abstract rules
-- **Content:** Research engineering, software development, financial analysis
-- **Impact:** Practical application of core principles in specific contexts
+### Layer 2: Domains (Domain Packs)
+- **Purpose:** Where and how the core applies in one field
+- **Content:** per pack, a `governance.md` (gate placements, supervision defaults, exact vs
+  statistical checks, sensitive data), skills in the Agent Skills layout, evaluation rubrics, and
+  reference examples
 
 ### Layer 3: Templates (Structural Scaffolds)
-- **Purpose:** Standardized patterns for creating rules and documentation
-- **Content:** Rule templates, planning templates, reflection templates
-- **Impact:** Ensures consistency and quality across all rules
+- **Purpose:** Consistent starting points
+- **Content:** domain pack, agent service descriptor, rule, plan, ADR, summary
 
 ### Layer 4: Examples (Real-world Demonstrations)
-- **Purpose:** Practical examples of rule implementation
-- **Content:** Real-world case studies and implementations
-- **Impact:** Demonstrates practical application and provides learning resources
+- **Purpose:** Practical application across domains
+- **Content:** the cross-domain integration example; domain-specific reference implementations
+  live inside their packs (`domains/*/examples/`)
 
 ---
 
@@ -69,38 +66,33 @@ co-agenticOS/
 
 ```
 co-agenticOS/
-├── 📄 README.md                    # Framework overview and usage guide
-├── 📄 LICENSE                      # MIT License
-├── 📄 CONTRIBUTING.md              # Rule contribution guidelines
-├── 📄 AUTHOR.md                    # Author information
-├── 📄 PROJECT_STRUCTURE.md         # This document
-├── 📁 core/                        # Abstract rules (universal principles)
-│   ├── 📁 manifesto/              # Cultural foundation
-│   │   └── 📄 00-principles.md    # Core cultural principles
-│   ├── 📁 workflow/               # Universal processes
-│   │   ├── 📄 agentic-development-loop.md # The 4-phase development process
-│   │   └── 📄 cursor-rules.md     # Cursor IDE configuration
-│   ├── 📁 ai-routing/             # AI model allocation
-│   │   └── 📄 universal-routing.md # Universal AI routing rules
-│   └── 📁 standards/              # Quality standards
-├── 📁 domains/                     # Instance rules (domain-specific)
-│   ├── 📁 research-engineering/   # Research engineering domain
-│   │   ├── 📄 abstract.md         # Domain overview and principles
-│   │   └── 📄 data-processing.md  # Data processing rule
-│   ├── 📁 software-development/   # Software development domain
-│   └── 📁 financial-analysis/     # Financial analysis domain
-├── 📁 templates/                   # Structural scaffolds
-│   ├── 📄 rule-template.md        # Template for creating rules
-│   ├── 📄 plan-template.md        # Daily planning template
-│   ├── 📄 ADR.md                  # Architecture Decision Record template
-│   └── 📄 Summary.md              # Daily summary template
-├── 📁 examples/                    # Real-world demonstrations
-│   └── 📄 cross-domain-workflow-integration.md # Cross-domain pattern application
-└── 📁 docs/                        # Additional documentation
-    ├── 📄 getting-started.md      # Getting started guide
-    ├── 📄 quick-start.md          # Quick start guide
-    ├── 📄 contribution-guidelines.md # Detailed contribution guide
-    └── 📄 documentation-guidelines.md # Documentation standards
+├── README.md  LICENSE  CONTRIBUTING.md  AUTHOR.md  CITATION.md  CITATION.cff  CHANGELOG.md
+├── core/
+│   ├── README.md
+│   ├── manifesto/00-principles.md
+│   ├── governance/
+│   │   ├── README.md                         # Index; how to read the status lines
+│   │   ├── 01-accountable-human-gate.md
+│   │   ├── 02-evidence-class.md
+│   │   ├── 03-supervision-level.md
+│   │   ├── 04-fail-direction.md
+│   │   └── 05-source-authority.md
+│   ├── workflow/agentic-development-loop.md, cursor-rules.md
+│   └── ai-routing/universal-routing.md
+├── domains/
+│   ├── README.md
+│   ├── gis/                                  # README, governance, skills/, evaluation/
+│   ├── digital-libraries/                    # README, governance, abstract, skills/, evaluation/, examples/dataverse-diva/
+│   ├── scientific-visualization/             # README, governance (skeleton)
+│   ├── general/                              # README, governance, skills/
+│   ├── research-engineering/                 # abstract, data-processing, project-management, examples/Agent-dev-GIS-Research/
+│   └── financial-analysis/                   # abstract, tax-data-processing, examples/Personal-Tax-Assistant/
+├── templates/
+│   ├── domain-pack/                          # README + pack, governance, skill and rubric templates
+│   ├── agent-service-descriptor/             # README + example YAML
+│   └── rule-template.md, PLAN.md, ADR.md, Summary.md, README.md
+├── examples/cross-domain-workflow-integration.md
+└── docs/                                     # getting started, governance philosophy, roadmap, contribution, citations
 ```
 
 ---
@@ -127,60 +119,28 @@ Information about the framework creator and contact details.
 
 ### Core Directory (`core/`)
 
-#### `core/manifesto/`
-Contains the cultural foundation and philosophical principles:
-- **`00-principles.md`**: Core cultural principles and manifesto
-
-#### `core/workflow/`
-Contains universal agentic processes:
-- **`agentic-development-loop.md`**: The 4-phase development process
-- **`cursor-rules.md`**: Cursor IDE configuration rules
-
-#### `core/ai-routing/`
-Contains AI model allocation rules:
-- **`universal-routing.md`**: Universal AI routing patterns
-
-#### `core/standards/`
-Contains universal quality standards:
-- Quality guidelines and validation criteria
+- **`manifesto/00-principles.md`**: the culture, seven principles (version 1.2.0).
+- **`governance/`**: the five governance principles every domain inherits, each written as rule,
+  reason, requirements, failure behaviour, one reference implementation, status line, and what a
+  domain pack decides.
+- **`workflow/`**: the four-phase agentic development loop; IDE rule configuration.
+- **`ai-routing/`**: AI model allocation patterns.
 
 ### Domains Directory (`domains/`)
 
-#### `domains/research-engineering/`
-Contains research engineering specific rules:
-- **`abstract.md`**: Domain overview and principles
-- **`data-processing.md`**: Data processing rule example
-
-#### `domains/software-development/`
-Contains software development specific rules:
-- Frontend, backend, and DevOps rules
-
-#### `domains/financial-analysis/`
-Contains financial analysis specific rules:
-- Risk assessment and data validation rules
+Each subfolder is a domain pack; see [`domains/README.md`](../domains/README.md) for the list and
+status of each. New packs start from `templates/domain-pack/`.
 
 ### Templates Directory (`templates/`)
 
-#### `templates/rule-template.md`
-Comprehensive template for creating new rules with:
-- Required sections and structure
-- Human-AI collaboration patterns
-- Quality metrics and validation
-- Continuous improvement processes
-
-#### `templates/plan-template.md`
-Template for daily planning with AI agent assignments
-
-#### `templates/ADR.md`
-Template for Architecture Decision Records
-
-#### `templates/Summary.md`
-Template for daily development summaries
+- **`domain-pack/`**: what a pack contains, what belongs in it, templates, publishing checklist.
+- **`agent-service-descriptor/`**: governance fields an agent offered as a service publishes.
+- **`rule-template.md`**, **`PLAN.md`**, **`ADR.md`**, **`Summary.md`**: rule, daily plan,
+  architecture decision record, daily summary.
 
 ### Examples Directory (`examples/`)
 
-#### `examples/project-setup-example.md`
-Complete example of implementing co-agenticOS in a real project
+- **`cross-domain-workflow-integration.md`**: applying patterns across domains.
 
 ### Documentation Directory (`docs/`)
 
@@ -222,11 +182,12 @@ Standards for framework documentation
 
 ## 🔧 Framework Customization
 
-### Creating New Domain Rules
-1. **Use Domain Abstract**: Start with domain abstract template
-2. **Follow Rule Template**: Use `templates/rule-template.md`
-3. **Include Examples**: Provide real-world examples
-4. **Validate Quality**: Ensure rules meet quality standards
+### Creating a New Domain Pack
+1. **Copy** `templates/domain-pack/` to `domains/<field>/`
+2. **Screen** each candidate skill or rule: general, mixed, domain or instance (see the template README)
+3. **Fill in** `governance.md`: what each core governance principle leaves to your field
+4. **Write skills** as contracts with their gates, exact and statistical checks, and failure behaviour
+5. **State the status** honestly and run the publishing checklist
 
 ### Modifying Existing Rules
 1. **Review Current Rule**: Understand existing structure

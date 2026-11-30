@@ -14,7 +14,7 @@ These rules protect against catastrophic failures. Follow strictly.
 ### NEVER Directly Modify Production Without Approval
 
 **What counts as production:**
-- Live server (dataversedev.fiu.edu or production URL)
+- Live server (development or production URL)
 - Production database
 - Production configuration files
 - Public-facing systems

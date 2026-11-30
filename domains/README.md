@@ -20,8 +20,39 @@ domains/
 │   ├── tax-data-processing.md    ← Tax processing with PII protection
 │   └── examples/
 │       └── Personal-Tax-Assistant/  ← Complete tax assistant reference
-└── software-development/         ← Software engineering (structure established)
+├── digital-libraries/            ← Repositories and research data management (RDM / FAIR)
+│   ├── README.md, governance.md  ← Pack index and governance placements
+│   ├── abstract.md, knowledge-management.md, workflow-patterns.md
+│   ├── skills/                   ← FAIR check, publication rights review, EML mapping
+│   ├── evaluation/               ← FAIR check calibration
+│   └── examples/dataverse-diva/  ← DIVA repository agent
+├── gis/                          ← Geospatial data collection and analysis
+│   ├── README.md, governance.md
+│   ├── skills/                   ← Earth-observation collection, DEM inundation analysis
+│   └── evaluation/               ← Inundation analysis review
+├── scientific-visualization/     ← Figures and presentations (skeleton)
+│   └── README.md, governance.md
+└── general/                      ← Practices every field shares
+    ├── README.md, governance.md
+    └── skills/                   ← Notify a person and their agent, cite the source, stakeholder update
 ```
+
+### Domain packs (2026)
+
+Since 2026 each domain is organized as a **domain pack**: the field's governance placements (where
+people approve, supervision defaults, exact vs statistical checks, sensitive data), its skills in the
+portable Agent Skills layout, and its evaluation rubrics. Every pack inherits the
+[core governance principles](../core/governance/README.md) and carries a status line saying how far
+it has been confirmed outside the system it came from. To start a new pack, copy
+[`templates/domain-pack/`](../templates/domain-pack/README.md).
+
+| Pack | Status |
+|---|---|
+| [gis](gis/README.md) | Seed: two skills and a review rubric, from one deployment |
+| [digital-libraries](digital-libraries/README.md) | In use (DIVA); RDM / FAIR extension seeded from one deployment |
+| [general](general/README.md) | Seed: three cross-discipline practices |
+| [scientific-visualization](scientific-visualization/README.md) | Skeleton: governance only, skills pending |
+| research-engineering, financial-analysis | Original domains; not yet restructured as packs |
 
 ---
 
@@ -62,8 +93,8 @@ Core Principle → Domain Adaptation → Practical Implementation
 - **[project-management.md](research-engineering/project-management.md)** - Research project workflows
 
 **Reference Implementation**:
-- **[Agent-dev-GIS-Research/](research-engineering/examples/Agent-dev-GIS-Research/)** - FIU GIS Platform
-  - **Context**: Florida International University GIS research department
+- **[Agent-dev-GIS-Research/](research-engineering/examples/Agent-dev-GIS-Research/)** - GIS Agent Platform (university research lab)
+  - **Context**: an academic GIS research group
   - **Problem**: Knowledge loss when programmers leave (hire-train-leave cycle)
   - **Solution**: AI agent system with vector database for institutional knowledge preservation
   - **Innovation**: ~2 weeks development eliminated months of repeated training
@@ -148,9 +179,20 @@ What type of project are you working on?
 │  └─ Use: financial-analysis/
 │     Examples: Tax processing, risk analysis, audit systems
 │
+├─ Geospatial data or analysis?
+│  └─ Use: gis/
+│
+├─ Repositories, research data, FAIR publication?
+│  └─ Use: digital-libraries/
+│
+├─ Figures and presentations?
+│  └─ Use: scientific-visualization/ (skeleton)
+│
+├─ Practices every team shares (notices, stakeholder updates)?
+│  └─ Use: general/
+│
 ├─ General Software Development?
-│  └─ Use: software-development/
-│     Examples: Web apps, APIs, mobile apps
+│  └─ No pack here: software-engineering skills live in the AgentLoom general skill set
 │
 └─ Multiple Domains?
    └─ Use: Cross-domain patterns from ../examples/
@@ -239,20 +281,20 @@ Each domain has an `abstract.md` that defines:
 
 ### What Makes Them Special
 
-Both reference implementations are **real production systems** with **proven track records**:
+Both reference implementations are **real production systems**. The figures below are the operators' own reports, not results of a published evaluation:
 
 #### GIS Agent Platform (Research Engineering)
-- **Real**: FIU GIS research department production system
-- **Proven**: Solved actual knowledge loss problem
+- **Real**: production system of an academic GIS research group
+- **Reported**: addressed a real knowledge-loss problem
 - **Innovation**: Vector DB + PostgreSQL hybrid architecture
 - **Impact**: Eliminated months of training time
 - **Time**: ~2 weeks development for lasting institutional value
 
 #### Personal Tax Assistant (Financial Analysis)
 - **Real**: Personal tax filing system (2023-2025+)
-- **Proven**: 3+ years, zero security incidents
+- **Reported**: 3+ years, no security incidents reported by the operator
 - **Innovation**: LLM as universal PDF format adapter
-- **Impact**: 80% time reduction, 100% CPA acceptance
+- **Impact** (operator-reported): 80% time reduction, 100% CPA acceptance
 - **Quality**: Non-professional producing professional-quality reports
 
 ### Why Real Examples Matter

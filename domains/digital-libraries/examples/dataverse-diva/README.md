@@ -1,11 +1,13 @@
 # DIVA Reference Implementation
 **Production-Validated AI Agent Configuration for Digital Libraries**
 
+> **About the figures in this example.** Numbers such as "100% consistency", "zero incidents" or "80% time reduction" are the operating team's own reports. They were not measured under a published evaluation, so read them as illustrations, not proof. co-agenticOS asks that every claim say what kind of evidence backs it ([evidence class principle](../../../../core/governance/README.md)).
+
 **Agent:** DIVA (Dataverse Intelligent Virtual Assistant)  
 **Domain:** Digital Libraries & Institutional Repositories  
 **Platform:** Dataverse  
 **Operational:** 3+ months production (2025)  
-**Institution:** Florida International University Libraries
+**Institution:** a university library (not named in the public framework)
 
 ---
 
@@ -428,9 +430,7 @@ After implementing DIVA's rules, you should see:
 
 ### External Resources
 
-- **DIVA Public Website:** https://dataversedev.fiu.edu/ai/
 - **Dataverse Project:** https://dataverse.org/
-- **FIU Libraries:** https://library.fiu.edu/
 
 ### Research Papers (Planned)
 

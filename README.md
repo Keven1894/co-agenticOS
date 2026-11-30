@@ -25,8 +25,8 @@ Four repos, four roles — split by *what they are* and by *agent lifecycle phas
 
 | Repo | Role | Lifecycle phase |
 |------|------|-----------------|
-| **co-agenticOS** (this repo) | Governance **spec** — rules, coordination, memory boundaries, verification | sets the rules |
-| [**AgentLoom**](https://github.com/Keven1894/AgentLoom) | Build **framework** — KG governance, validators, propose-review-accept | **authoring time** (build & govern the agent) |
+| **co-agenticOS** (this repo) | Governance **spec** — culture, five governance principles every field inherits, and per-field domain packs | sets the rules |
+| [**AgentLoom**](https://github.com/Keven1894/AgentLoom) | Build **framework** — KG governance, validators, propose-review-accept, the execution mechanisms that enforce the principles, and a general skill set | **authoring time** (build & govern the agent) |
 | [**AgentLoom Runtime**](https://github.com/Keven1894/agentloom-runtime) | Runtime **library** — layered memory, graph-first retrieval, file→DB sync | **run time** (the deployed agent remembers & retrieves) |
 | [**ucgis-agentloom-2026-workshop**](https://github.com/Keven1894/ucgis-agentloom-2026-workshop) | A concrete **instance** — a worked, forkable example | a use of all of the above |
 
@@ -44,10 +44,13 @@ Theory and methodology lineage: [Agentic-AI Research Roadmap](https://github.com
 **There is no `pip install co-agenticOS`.** This repository is a **governance spec +
 template library**, not runnable application code. To use it:
 
-1. **Read** the manifesto and core docs under `core/` and `docs/` to understand the
-   culture, coordination rules, and memory boundaries.
-2. **Copy** templates from `templates/` into your own project (rules, behaviors,
-   domain folders) and adapt them to your team.
+1. **Read** the [manifesto](core/manifesto/00-principles.md) (culture) and the
+   [governance principles](core/governance/README.md) (the checkable rules every field
+   inherits, each with its evidence status).
+2. **Pick or start a domain pack.** Use an existing pack under [`domains/`](domains/README.md)
+   (GIS, digital libraries and research data management, scientific visualization, general
+   practices) or copy [`templates/domain-pack/`](templates/domain-pack/README.md) for your field.
+   Copy its skills (Agent Skills layout) into your project and fill in the instance settings.
 3. **Build** your executable agent with [AgentLoom](https://github.com/Keven1894/AgentLoom)
    (authoring-time KG governance) and deploy with
    [agentloom-runtime](https://github.com/Keven1894/agentloom-runtime) when you need
@@ -55,6 +58,9 @@ template library**, not runnable application code. To use it:
 4. **Study** a worked instance in the
    [UCGIS 2026 workshop repo](https://github.com/Keven1894/ucgis-agentloom-2026-workshop)
    if you want a forkable geospatial example.
+5. **Offering an agent as a service?** Publish the governance fields in
+   [`templates/agent-service-descriptor/`](templates/agent-service-descriptor/README.md) with it,
+   so callers know what its outputs may be used for and where a person must step in.
 
 If you expected an importable Python package, use **AgentLoom** or **agentloom-runtime**
 instead — co-agenticOS sets the *rules culture* those tools implement.
@@ -139,21 +145,25 @@ Yet most engineering practices, from Agile to DevOps, were designed for human-on
 
 ## 🧩 Core Principles
 
-1. **Co-Creation over Automation**  
-   AI agents are collaborators, not replacements.  
-2. **Transparency over Speed**  
-   Every agentic action must be observable, traceable, and explainable.  
-3. **Continuous Reflection**  
-   Every iteration includes documentation, reasoning, and summary.  
-4. **Culture-Driven Development**  
-   The most sustainable system is one that nurtures shared values and rituals.  
-5. **Decentralized Self-Regulation over Top-Down Control**  
-   Bottom-up ethical practice through shared cultural norms is more effective than waiting for centralized regulation that arrives too late.
+**Culture**: the [manifesto](core/manifesto/00-principles.md), seven principles.
+1. **We believe in co-agency**: humans and agents are partners.
+2. **Culture is the compiler**: shared intent shapes quality more than any tool.
+3. **Transparency is trust**: every AI action is explainable and documented, and **reversible, or gated if not**.
+4. **Documentation is dialogue**.
+5. **Iteration is reflection**.
+6. **The system learns us**.
+7. **Decentralized self-regulation over top-down control**: culture sets the norms; checks that can fail enforce them.
+
+**Governance**: [five principles](core/governance/README.md) every domain pack inherits, each with one
+reference implementation and an honest status line.
+1. **Accountable human gate**: nothing irreversible happens until a named person takes an explicit, logged action.
+2. **Evidence class**: only exact evidence may block or auto-approve; statistical evidence may only annotate or flag.
+3. **Supervision level**: set per agent, task and environment; moves up on evidence, down after incidents.
+4. **Fail direction follows recoverability**: advisors fail open; authorities fail closed.
+5. **Source authority**: live state is read, not searched; conflicts are resolved by precedence and shown.
 
 > "In the absence of effective top-down regulation, bottom-up self-regulation  
 >  through shared cultural norms is our best defense against AI risks."
-
-See [`core/manifesto/00-principles.md`](core/manifesto/00-principles.md) for the complete cultural manifesto and philosophical foundation.
 
 ---
 
@@ -162,29 +172,27 @@ See [`core/manifesto/00-principles.md`](core/manifesto/00-principles.md) for the
 ```
 co-agenticOS/
 │
-├── core/                         ← Abstract Rules (Domain-independent)
-│   ├── manifesto/                ← Core culture & behavior principles
-│   ├── workflow/                 ← Universal agentic processes
-│   ├── ai-routing/               ← AI model allocation rules
-│   └── standards/                ← Universal quality standards
+├── core/                         ← Abstract rules (every field)
+│   ├── manifesto/                ← Culture: seven principles
+│   ├── governance/               ← Five governance principles, with status lines
+│   ├── workflow/                 ← The agentic development loop
+│   └── ai-routing/               ← AI model allocation patterns
 │
-├── domains/                      ← Instance Rules (Domain-specific)
-│   ├── research-engineering/     ← Research engineering rules
-│   ├── software-development/    ← Software development rules
-│   └── financial-analysis/      ← Financial analysis rules
+├── domains/                      ← Domain packs (one field each)
+│   ├── gis/                      ← Geospatial collection and analysis
+│   ├── digital-libraries/        ← Repositories, RDM / FAIR publication (with the DIVA example)
+│   ├── scientific-visualization/ ← Figures and presentations (skeleton)
+│   ├── general/                  ← Practices every field shares
+│   ├── research-engineering/     ← Research engineering (with the GIS Agent Platform example)
+│   └── financial-analysis/       ← Financial analysis (with the Personal Tax Assistant example)
 │
-├── templates/                    ← Structural scaffolds
-│   ├── rule-template.md          ← Template for writing rules
-│   ├── plan-template.md          ← Planning templates
-│   └── reflection-template.md    ← Reflection templates
+├── templates/                    ← Scaffolds
+│   ├── domain-pack/              ← Start a new domain pack
+│   ├── agent-service-descriptor/ ← Governance fields for an agent offered as a service
+│   ├── rule-template.md, PLAN.md, ADR.md, Summary.md
 │
-└── examples/                     ← Real-world demonstrations
-    ├── cross-domain-workflow-integration.md ← Cross-domain pattern application
-    └── domains/                   ← Domain-specific examples
-        ├── research-engineering/
-        │   └── Agent-dev-GIS-Research/ ← Complete GIS platform example
-        └── financial-analysis/
-            └── Personal-Tax-Assistant/ ← Complete tax processing example
+├── examples/                     ← Cross-domain integration example
+└── docs/                         ← Guides, philosophy, roadmap, contribution rules
 ```
 
 ---
@@ -230,7 +238,7 @@ This loop runs continuously — forming the "co-agentic flywheel."
 co-agenticOS is a **Rule & Template Framework** — not a codebase. You import its patterns into your own projects to build AI collaboration culture.
 
 ### Step 2: Study the Reference Example
-Start with the **FIU GIS Agent Platform** example:
+Start with the **GIS Agent Platform** example:
 ```bash
 # Explore the complete reference implementation
 domains/research-engineering/examples/Agent-dev-GIS-Research/
@@ -249,8 +257,8 @@ Select rules that match your project type:
 - `domains/research-engineering/project-management.md` - Complete project management framework
 - `domains/research-engineering/data-processing.md` - Data processing with AI assistance
 
-**For Software Development:**
-- `domains/software-development/` - Frontend, backend, and DevOps rules
+**For GIS, research data, visualization, or shared practices:**
+- `domains/gis/`, `domains/digital-libraries/`, `domains/scientific-visualization/`, `domains/general/` - domain packs with governance placements and skills
 
 **For Financial Analysis:**
 - `domains/financial-analysis/tax-data-processing.md` - Tax data processing with AI assistance
@@ -319,8 +327,8 @@ MIT License — open and remixable.
 
 ### Quick Citation (APA)
 ```
-Guan, B. K. (2025). co-agenticOS: The Culture of AI-Involved Software Engineering 
-    (Version 1.0.0) [Software framework]. GitHub. 
+Guan, B. K. (2026). co-agenticOS: The Culture of AI-Involved Software Engineering 
+    (Version 1.1.0) [Software framework]. GitHub. 
     https://github.com/Keven1894/co-agenticOS
 ```
 

@@ -58,7 +58,7 @@ Summarize (AI documents, Human reflects)
 - **Review Agent:** Analyzes code quality and suggests improvements
 - **Planning Agent:** Helps with strategic planning and task breakdown
 
-### Cultural Principles
+### Four Everyday Habits (from the [manifesto](../core/manifesto/00-principles.md); the governance rules are in [core/governance](../core/governance/README.md))
 1. **Co-Creation over Automation** — AI as collaborator, not replacement
 2. **Transparency over Speed** — Every AI action is explainable
 3. **Continuous Reflection** — Every iteration includes learning

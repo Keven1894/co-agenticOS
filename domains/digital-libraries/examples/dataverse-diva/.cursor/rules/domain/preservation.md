@@ -306,7 +306,7 @@ Dataset newVersion = datasetService.createVersion(dataset);
 // Version appended: v1, v2, v3
 
 // Cite specific version:
-// Smith, J. (2025). Dataset Title. V2. FIU. doi:10.5064/F6-ABC/V2
+// Smith, J. (2025). Dataset Title. V2. Example University. doi:10.5064/F6-ABC/V2
 ```
 
 **Preservation benefit:** Can track evolution, restore old versions.

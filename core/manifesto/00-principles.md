@@ -3,8 +3,8 @@
 
 **Created by:** Boyuan (Keven) Guan  
 **Contact:** keven1894@gmail.com | [LinkedIn](https://www.linkedin.com/in/boyuan-keven-guan/)  
-**Version:** 1.1.0 | **Date:** November 2025  
-**Update**: Added Principle 7 - Decentralized Self-Regulation
+**Version:** 1.2.0 | **Date:** November 2026  
+**Update**: 1.2.0 restates Principle 3 ("reversible, or gated if not") and Principle 7 (culture sets the norms, programs enforce them). 1.1.0 added Principle 7.
 
 ---
 
@@ -17,7 +17,8 @@ The clarity of shared intent and ethical reflection determines software quality
 more than any programming language or framework.
 
 ## 3. Transparency is Trust
-Every AI action — prompt, decision, or generation — must be explainable, reversible, and documented.
+Every AI action — prompt, decision, or generation — must be explainable and documented.  
+It must also be **reversible, or gated if not**: an action that cannot be undone (deleting data, publishing, writing to someone outside the team) waits until an accountable human has approved it.
 
 ## 4. Documentation is Dialogue
 Logs, ADRs, and daily summaries are not chores; they are the ongoing conversation  
@@ -30,12 +31,6 @@ The agentic loop never stops learning.
 ## 6. The System Learns Us
 While we teach the system, it mirrors our culture.  
 Therefore, shaping co-agenticOS is shaping ourselves.
-
----
-
-### Guiding Question
-> "What if software engineering were as much about cultivating shared intelligence  
->  as it is about shipping features?"
 
 ---
 
@@ -62,6 +57,7 @@ Instead of waiting for external control, we practice **self-imposed discipline**
 - Share and standardize these rules across communities
 - Hold ourselves accountable to transparent practices
 - Build culture that prevents AI misuse from within
+- **Turn the norms that matter into checks**: culture is where the norms come from; programs enforce them. A rule that matters is backed by something that can fail (a test, a gate, a runtime check). A rule that no test could ever falsify is an aspiration, not a control.
 
 **The co-agenticOS Approach:**
 - **Every rule is a commitment** - Practitioners commit to ethical AI use
@@ -86,4 +82,5 @@ because in the co-agentic era, every commit is also a cultural act.
 
 We commit to **self-regulation through shared culture**,  
 because decentralized ethical practice is more effective than waiting for  
-centralized control that arrives too late.
+centralized control that arrives too late,  
+and to enforcing what we agree on with checks that can fail, not with good intentions alone.

@@ -47,7 +47,7 @@ This document summarizes the comprehensive analysis and organization work perfor
 - **License**: MIT License
 
 ### Production Examples
-1. **GIS Agent Platform** - Research engineering (FIU)
+1. **GIS Agent Platform** - Research engineering (an academic GIS research group)
    - Solves knowledge loss cycle
    - Vector DB + PostgreSQL architecture
    - ~2 weeks dev eliminated months of training

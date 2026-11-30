@@ -70,7 +70,7 @@ examples/
 ### GIS Agent Platform (Research Engineering)
 **Location**: `../domains/research-engineering/examples/Agent-dev-GIS-Research/`
 
-**Overview**: Production system for Florida International University GIS research department
+**Overview**: Production system for an academic GIS research group
 
 **Problem Solved**: Knowledge loss when programmers leave (hire-train-leave cycle)
 

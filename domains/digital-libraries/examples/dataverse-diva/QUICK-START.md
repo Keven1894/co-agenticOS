@@ -81,7 +81,7 @@ What are we working on today?"
 ```javascript
 const { sendDivaEmail } = require('./ai-backend/mail/diva_mailer.js');
 await sendDivaEmail({
-  to: 'user@fiu.edu',
+  to: 'user@example.org',
   subject: 'Your Subject',
   body: 'Your message'
 });

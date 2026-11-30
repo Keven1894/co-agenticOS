@@ -116,7 +116,7 @@ examples/      # Real-world demonstrations
 - **Complete Reference**: GIS Agent Platform example
 
 **GIS Platform Contribution**:
-- **Source**: FIU GIS research project (Florida International University)
+- **Source**: an academic GIS research group
 - **Location**: `domains/research-engineering/examples/Agent-dev-GIS-Research/`
 
 **Background Story**:
@@ -186,7 +186,7 @@ Despite having a CPA partnership, the annual tax preparation process was emotion
   - Critical-priority data privacy rules with automatic PII redaction
   - Seven-phase tax processing workflow (collection → extraction → analysis → calculation → reporting → review)
   - IRS compliance validation and CPA-ready report generation
-  - Proven security: zero PII exposures in 3+ years of operation
+  - Reported security record: no PII exposures in 3+ years of operation (operator-reported)
   - 100% CPA acceptance rate without modifications
 
 **Results**:
@@ -296,7 +296,7 @@ Despite having a CPA partnership, the annual tax preparation process was emotion
 ## 📚 Why Each Example Was Created
 
 ### GIS Agent Platform
-**Source**: FIU GIS research project  
+**Source**: an academic GIS research group  
 **Purpose**: Demonstrate research engineering workflow  
 **Key Features**:
 - Modular rule system with priority management
@@ -379,14 +379,14 @@ This section will grow as the community contributes. Future entries might includ
   - Core/Abstract Rules: 4 (manifesto, workflow, AI routing, standards)
   - Domain Instance Rules: 6+ (data processing, project management, tax processing, etc.)
 - **Examples**: 2 complete production reference implementations
-  - **GIS Agent Platform** - Research engineering (FIU GIS research project)
+  - **GIS Agent Platform** - Research engineering (an academic GIS research group)
   - **Personal Tax Assistant** - Financial analysis (personal tax filing system)
 - **Templates**: 4 comprehensive templates (Rule, Plan, ADR, Summary)
 - **Documentation Files**: 40+ files
 - **Total Content**: 10,000+ lines of documentation
 - **Languages**: English (with multi-language discussion support)
 - **Contributors**: 2 (1 human founder, 1 AI co-creator)
-- **Production Use**: Both examples are real production systems with proven track records (2023-2025+)
+- **Production Use**: Both examples are real production systems (2023-2025+); their track records are operator-reported
 
 ### Growth Trajectory
 - **Week 1**: Framework foundation established

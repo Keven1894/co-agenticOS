@@ -1,6 +1,6 @@
 ---
 title: "Documentation Templates"
-description: "Standard templates for common documentation types in the FIU GIS Agent Platform"
+description: "Standard templates for common documentation types in the GIS Agent Platform"
 version: "1.0.0"
 last_updated: "2025-01-25"
 scope: "documentation"

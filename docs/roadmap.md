@@ -1,8 +1,8 @@
 # co-agenticOS Roadmap
 ### Future Vision and Development Plans
 
-**Last Updated:** November 9, 2025  
-**Current Version:** 1.0.0  
+**Last Updated:** November 30, 2026  
+**Current Version:** 1.1.0 (November 2026)  
 **Maintained by:** Boyuan (Keven) Guan
 
 > **Part of the [Agentic-AI Engineering Framework](https://github.com/Keven1894/Agentic-AI-Research-Roadmap)**  
@@ -39,7 +39,7 @@ co-agenticOS aims to become the **de facto cultural operating system** for human
 
 - [x] Core manifesto and cultural principles
 - [x] Four-layer framework architecture (core, domains, templates, examples)
-- [x] Research engineering domain with **FIU GIS Agent Platform** reference implementation
+- [x] Research engineering domain with **GIS Agent Platform** reference implementation
 - [x] Financial analysis domain with **Personal Tax Assistant** reference implementation
 - [x] Comprehensive template system (Rule, Plan, ADR, Summary)
 - [x] AI agent-friendly contribution system (.cursor/ rules for framework itself)
@@ -56,7 +56,7 @@ co-agenticOS aims to become the **de facto cultural operating system** for human
 - ✅ **Personal Tax Assistant** - High-security financial analysis with PII protection
   - Solves: Emotional burden of annual tax preparation for non-professionals
   - Innovation: LLM-powered PDF format adaptation (self-adaptive extraction)
-  - Impact: 80% time reduction + 100% CPA acceptance rate
+  - Impact (operator-reported): 80% time reduction + 100% CPA acceptance rate
 
 **Technical Innovations**:
 - Vector database chunking and embedding optimization
@@ -64,11 +64,48 @@ co-agenticOS aims to become the **de facto cultural operating system** for human
 - Automated PII redaction and security validation
 - Direct professional integration (CPA workflow)
 
-**Impact**: Established solid foundation for framework growth with two production-proven examples solving real-world pain points
+**Impact**: Established solid foundation for framework growth with two production examples solving real-world pain points
 
 ---
 
-### Q1 2026 - Domain Expansion
+### 2026: what was done
+
+The quarterly plans below were written in November 2025. This section records what actually
+happened in 2026; the plans that did not happen are kept underneath as a record.
+
+- **Digital Libraries domain** with the DIVA repository-agent case study (late 2025).
+- **Positioning in the AgentLoom family** (June 2026): co-agenticOS is the governance spec;
+  [AgentLoom](https://github.com/Keven1894/AgentLoom) is the build framework;
+  [agentloom-runtime](https://github.com/Keven1894/agentloom-runtime) is the runtime library.
+- **Framework review and update** (November 2026), drawn from a production research-data platform
+  (EnviStor / Envita) and screened for generality before publication:
+  - [core governance principles](../core/governance/README.md): accountable human gate, evidence
+    class, supervision level, fail direction, source authority, each with an honest status line;
+  - manifesto 1.2.0: "reversible, or gated if not"; culture sets the norms, checks enforce them;
+  - **domain packs** ([template](../templates/domain-pack/README.md)): GIS (new), digital libraries
+    extended with research data management and FAIR publication, general practices (new), and a
+    scientific-visualization skeleton;
+  - [governance fields for agent service descriptors](../templates/agent-service-descriptor/README.md);
+  - unmeasured figures relabelled as self-reports; institution and host details removed from
+    the public text.
+
+**Release**: **1.1.0** (additive: new principles, packs and templates; the manifesto keeps its own
+version, 1.2.0).
+
+### Next
+
+- **Second implementations** of each governance principle. Every principle is currently below the
+  bar for "established practice" (an independent second implementation, or adoption in two other
+  fields); reports from other teams are the most valuable contribution.
+- **Seed skills** for the scientific-visualization pack.
+- **Restructure** research engineering and financial analysis as domain packs.
+- **New packs** as instances mature: environmental science, public health, computer science.
+- **A first published service descriptor** using the governance fields, in an external descriptor
+  format.
+
+---
+
+### Q1 2026 - Domain Expansion (plan written 2025; not started, superseded by the domain packs)
 
 **Status**: PLANNED
 
@@ -101,7 +138,7 @@ co-agenticOS aims to become the **de facto cultural operating system** for human
 
 ---
 
-### Q2 2026 - Enterprise Features
+### Q2 2026 - Enterprise Features (plan written 2025; not started)
 
 **Status**: PLANNED
 
@@ -134,7 +171,7 @@ co-agenticOS aims to become the **de facto cultural operating system** for human
 
 ---
 
-### Q3 2026 - Global Expansion
+### Q3 2026 - Global Expansion (plan written 2025; not started)
 
 **Status**: PLANNED
 
@@ -161,7 +198,7 @@ co-agenticOS aims to become the **de facto cultural operating system** for human
 
 ---
 
-### Q4 2026 - Advanced AI Integration
+### Q4 2026 - Advanced AI Integration (plan written 2025; not started)
 
 **Status**: RESEARCH
 
@@ -195,6 +232,8 @@ co-agenticOS aims to become the **de facto cultural operating system** for human
 ---
 
 ## 📊 Domain Priority List
+
+*Written in 2025. The 2026 direction is field packs harvested from working agents; see "Next" above.*
 
 ### High Priority (Q1 2025)
 1. **Data Science & ML** - High demand, clear use cases
@@ -297,7 +336,7 @@ This roadmap is reviewed and updated:
 - **Quarterly**: Major revisions based on community feedback
 - **Annually**: Long-term vision refinement
 
-**Next Review**: December 1, 2025
+**Next Review**: at the next release
 
 ---
 

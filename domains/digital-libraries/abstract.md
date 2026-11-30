@@ -4,7 +4,7 @@
 **Created by:** Extracted from DIVA (Dataverse Intelligent Virtual Assistant) operational experience  
 **Date:** November 12, 2025  
 **Status:** Production-validated (3+ months)  
-**Evidence Quality:** Excellent
+**Evidence Quality:** One production instance (DIVA); figures are the operating team's own reports, not independently measured
 
 ---
 
@@ -141,14 +141,14 @@
 
 ## 🎯 Success Metrics
 
-### Quantitative Evidence (DIVA Validation)
+### Reported Figures (DIVA, self-reported by the operating team)
 
 | Metric | Result | Significance |
 |--------|--------|--------------|
 | **Operational Duration** | 3+ months | Long-term stability |
 | **Rule Consistency** | 100% | Perfect adherence |
 | **Deployment Success** | 100% (50+) | Reliability |
-| **Security Incidents** | 0 | Safety validated |
+| **Security Incidents** | 0 reported | None reported |
 | **Team Satisfaction** | 9.2/10 | High acceptance |
 | **Documentation Quality** | 95% (A grade) | Excellence |
 | **Token Efficiency** | 87% reduction | Scalability |
@@ -215,13 +215,12 @@
 
 ### DIVA Case Study
 
-**Source:** Florida International University - Dataverse Development Environment  
+**Source:** a university library's Dataverse development environment  
 **Agent:** DIVA (Dataverse Intelligent Virtual Assistant)  
 **Duration:** 3+ months production operation  
-**Public Website:** https://dataversedev.fiu.edu/ai/
 
 **Key Innovations:**
-1. **Institutional Memory System** - Rules-as-memory (100% consistency)
+1. **Institutional Memory System** - Rules-as-memory (consistency self-reported across 50+ sessions)
 2. **Schema-Based Context** - +23% accuracy improvement
 3. **Tiered Configuration** - 87% token reduction
 4. **Multi-Role Architecture** - Single agent, dual role (admin + developer)
@@ -460,7 +459,6 @@
 - Preservation principles: `preservation.md`
 
 **External Resources:**
-- DIVA Public Website: https://dataversedev.fiu.edu/ai/
 - Dataverse Project: https://dataverse.org/
 - FAIR Principles: https://www.go-fair.org/
 - DataCite Schema: https://schema.datacite.org/
