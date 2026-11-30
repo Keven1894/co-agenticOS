@@ -13,7 +13,8 @@ templates/
 ├── PLAN.md              ← Daily planning template
 ├── ADR.md               ← Architecture Decision Record template
 ├── Summary.md           ← Daily summary template
-└── domain-pack/         ← Template for a new domain pack (governance, skills, rubrics)
+├── domain-pack/         ← Template for a new domain pack (governance, skills, rubrics)
+└── agent-service-descriptor/  ← Governance fields an agent offered as a service must publish
 ```
 
 For a new field, start from [`domain-pack/`](domain-pack/README.md): it explains what a pack contains,

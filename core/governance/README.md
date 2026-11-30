@@ -80,6 +80,10 @@ implementation is the most valuable contribution this folder can receive.
   sensitive in a tax workflow) belong to the domain packs.
 - **Instance details** (host names, table names, thresholds) belong to the instance.
 
+**When an agent is offered as a service**, its descriptor carries one governance field per principle
+(release boundary, human gates, supervision level, evidence class, effect class, sensitivity, source
+authority, provenance): see the [agent service descriptor template](../../templates/agent-service-descriptor/README.md).
+
 **Origin.** These five principles were extracted from the EnviStor / Envita research-data
 platform and its sibling agents during the 2026 AgentLoom framework review, then screened for
 generality: each was judged able to work unchanged in an unrelated field before it was
