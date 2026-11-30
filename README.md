@@ -327,8 +327,8 @@ MIT License — open and remixable.
 
 ### Quick Citation (APA)
 ```
-Guan, B. K. (2025). co-agenticOS: The Culture of AI-Involved Software Engineering 
-    (Version 1.0.0) [Software framework]. GitHub. 
+Guan, B. K. (2026). co-agenticOS: The Culture of AI-Involved Software Engineering 
+    (Version 1.1.0) [Software framework]. GitHub. 
     https://github.com/Keven1894/co-agenticOS
 ```
 

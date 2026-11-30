@@ -2,7 +2,7 @@
 ### Future Vision and Development Plans
 
 **Last Updated:** November 30, 2026  
-**Current Version:** 1.0.0 (next release proposed as 1.1.0, see "2026: what was done")  
+**Current Version:** 1.1.0 (November 2026)  
 **Maintained by:** Boyuan (Keven) Guan
 
 > **Part of the [Agentic-AI Engineering Framework](https://github.com/Keven1894/Agentic-AI-Research-Roadmap)**  
@@ -89,8 +89,8 @@ happened in 2026; the plans that did not happen are kept underneath as a record.
   - unmeasured figures relabelled as self-reports; institution and host details removed from
     the public text.
 
-**Next release**: proposed as **1.1.0** (additive: new principles, packs and templates; the manifesto
-keeps its own version, 1.2.0). Decided at the owner review before tagging.
+**Release**: **1.1.0** (additive: new principles, packs and templates; the manifesto keeps its own
+version, 1.2.0).
 
 ### Next
 

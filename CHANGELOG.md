@@ -8,7 +8,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### 2026 framework update (proposed release 1.1.0)
+## [1.1.0] - 2026-11-30
+
+### 2026 framework update
 
 #### Added
 - **Governance principles** (`core/governance/`): accountable human gate, evidence class, supervision
