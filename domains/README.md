@@ -62,8 +62,8 @@ Core Principle → Domain Adaptation → Practical Implementation
 - **[project-management.md](research-engineering/project-management.md)** - Research project workflows
 
 **Reference Implementation**:
-- **[Agent-dev-GIS-Research/](research-engineering/examples/Agent-dev-GIS-Research/)** - FIU GIS Platform
-  - **Context**: Florida International University GIS research department
+- **[Agent-dev-GIS-Research/](research-engineering/examples/Agent-dev-GIS-Research/)** - GIS Agent Platform (university research lab)
+  - **Context**: an academic GIS research group
   - **Problem**: Knowledge loss when programmers leave (hire-train-leave cycle)
   - **Solution**: AI agent system with vector database for institutional knowledge preservation
   - **Innovation**: ~2 weeks development eliminated months of repeated training
@@ -242,7 +242,7 @@ Each domain has an `abstract.md` that defines:
 Both reference implementations are **real production systems** with **proven track records**:
 
 #### GIS Agent Platform (Research Engineering)
-- **Real**: FIU GIS research department production system
+- **Real**: production system of an academic GIS research group
 - **Proven**: Solved actual knowledge loss problem
 - **Innovation**: Vector DB + PostgreSQL hybrid architecture
 - **Impact**: Eliminated months of training time

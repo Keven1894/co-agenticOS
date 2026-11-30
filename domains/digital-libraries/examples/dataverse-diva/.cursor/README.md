@@ -301,8 +301,8 @@ DIVA (3 months) → These rules → You (New Agent)
 ## 📞 Questions or Issues?
 
 **For DIVA-specific questions:**
-- Check: https://dataversedev.fiu.edu/ai/
-- Contact: FIU Libraries GIS Center
+- Check: the instance's public page
+- Contact: the instance's maintainers
 
 **For co-agenticOS framework:**
 - Repository: https://github.com/Keven1894/co-agenticOS

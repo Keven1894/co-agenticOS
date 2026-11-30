@@ -1,4 +1,4 @@
-# FIU GIS Agent Platform - Cursor AI Rules
+# GIS Agent Platform (university research lab) - Cursor AI Rules
 
 ## 🎯 Quick Reference
 
@@ -63,4 +63,4 @@ For comprehensive rule details, see `rules/README.md` in this directory.
 
 ---
 
-*This configuration ensures consistent, high-quality development practices across the entire FIU GIS Agent Platform project.*
+*This configuration ensures consistent, high-quality development practices across the entire GIS Agent Platform project.*

@@ -123,7 +123,7 @@ sleep 45
 
 ```bash
 # 1. Check HTTP response
-HTTP_CODE=$(curl -s -o /dev/null -w "%{http_code}" https://dataversedev.fiu.edu)
+HTTP_CODE=$(curl -s -o /dev/null -w "%{http_code}" https://dataverse.example.org)
 
 if [ "$HTTP_CODE" != "200" ]; then
     echo "❌ HTTP check failed: $HTTP_CODE"
@@ -138,7 +138,7 @@ echo "✅ HTTP check passed (200)"
 ssh user@server "tail -50 /opt/payara6/glassfish/domains/domain1/logs/server.log" | grep -i "error\|exception\|fatal"
 
 # 3. Test key functionality
-curl -s https://dataversedev.fiu.edu/api/info/version | grep "version"
+curl -s https://dataverse.example.org/api/info/version | grep "version"
 
 # 4. Check service status
 ssh user@server "systemctl status payara6 | grep 'Active:'"
@@ -162,7 +162,7 @@ if [ "$TARGET_ENV" == "production" ]; then
     node -e "
         const {sendDivaEmail} = require('./ai-backend/mail/diva_mailer.js');
         sendDivaEmail({
-            to: 'team@fiu.edu',
+            to: 'team@example.org',
             subject: '✅ Production Deployment Complete',
             body: 'Dataverse 6.0 deployed successfully at ' + new Date()
         });
@@ -201,7 +201,7 @@ ssh user@server "
 sleep 45
 
 # 4. Verify rollback
-HTTP_CODE=$(curl -s -o /dev/null -w "%{http_code}" https://dataversedev.fiu.edu)
+HTTP_CODE=$(curl -s -o /dev/null -w "%{http_code}" https://dataverse.example.org)
 
 if [ "$HTTP_CODE" == "200" ]; then
     echo "✅ Rollback successful"

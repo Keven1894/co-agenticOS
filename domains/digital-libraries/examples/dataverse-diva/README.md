@@ -5,7 +5,7 @@
 **Domain:** Digital Libraries & Institutional Repositories  
 **Platform:** Dataverse  
 **Operational:** 3+ months production (2025)  
-**Institution:** Florida International University Libraries
+**Institution:** a university library (not named in the public framework)
 
 ---
 
@@ -428,9 +428,7 @@ After implementing DIVA's rules, you should see:
 
 ### External Resources
 
-- **DIVA Public Website:** https://dataversedev.fiu.edu/ai/
 - **Dataverse Project:** https://dataverse.org/
-- **FIU Libraries:** https://library.fiu.edu/
 
 ### Research Papers (Planned)
 

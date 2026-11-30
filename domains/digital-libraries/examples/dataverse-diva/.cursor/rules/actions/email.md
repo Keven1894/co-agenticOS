@@ -40,7 +40,7 @@
 const { sendDivaEmail } = require('./ai-backend/mail/diva_mailer.js');
 
 await sendDivaEmail({
-  to: 'user@fiu.edu',
+  to: 'user@example.org',
   subject: 'Deployment Complete',
   body: 'The production deployment completed successfully at ' + new Date().toLocaleString()
 });
@@ -50,7 +50,7 @@ await sendDivaEmail({
 
 ```javascript
 await sendDivaEmail({
-  to: 'team@fiu.edu',
+  to: 'team@example.org',
   subject: 'Weekly Summary',
   body: 'Plain text version',
   html: `
@@ -68,7 +68,7 @@ await sendDivaEmail({
 
 ```javascript
 await sendDivaEmail({
-  to: 'researcher@fiu.edu',
+  to: 'researcher@example.org',
   subject: 'Data Export Ready',
   body: 'Your requested data export is attached.',
   attachments: [
@@ -86,7 +86,7 @@ await sendDivaEmail({
 const template = 'deployment_notification'; // Pre-defined template
 
 await sendDivaEmail({
-  to: 'devteam@fiu.edu',
+  to: 'devteam@example.org',
   template: template,
   data: {
     deployment_time: new Date(),

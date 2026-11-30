@@ -1,6 +1,6 @@
 ---
 title: "Documentation Organization Guide"
-description: "Quick reference for organizing documentation in the FIU GIS Agent Platform"
+description: "Quick reference for organizing documentation in the GIS Agent Platform"
 version: "1.0.0"
 last_updated: "2025-01-25"
 scope: "documentation"

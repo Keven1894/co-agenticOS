@@ -37,7 +37,7 @@
   <titles>
     <title>Research Data from Study X</title>
   </titles>
-  <publisher>Florida International University</publisher>
+  <publisher>Example University</publisher>
   <publicationYear>2025</publicationYear>
   <resourceType resourceTypeGeneral="Dataset">Research Data</resourceType>
 </resource>
@@ -99,7 +99,7 @@ public void validateDataCiteMetadata(Metadata metadata) {
 <dc:creator>Smith, John</dc:creator>
 <dc:subject>Oceanography</dc:subject>
 <dc:description>Monthly ocean temperature readings from...</dc:description>
-<dc:publisher>FIU Libraries</dc:publisher>
+<dc:publisher>Example University Libraries</dc:publisher>
 <dc:date>2024-12-01</dc:date>
 <dc:type>Dataset</dc:type>
 <dc:format>CSV</dc:format>
@@ -199,7 +199,7 @@ public DatasetMetadata createMetadata() {
     metadata.setAuthor("Smith, John", "0000-0002-1825-0097"); // Name + ORCID
     metadata.setDescription("Complete description of research data...");
     metadata.setSubject("Oceanography"); // From controlled vocabulary
-    metadata.setPublisher("Florida International University");
+    metadata.setPublisher("Example University");
     metadata.setProductionDate("2024");
     
     // Optional but recommended

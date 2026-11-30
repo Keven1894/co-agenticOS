@@ -1,6 +1,6 @@
 ---
 title: "System Behavior Rules"
-description: "Core system behavior and engineering principles for the FIU GIS Agent Platform"
+description: "Core system behavior and engineering principles for the GIS Agent Platform"
 version: "1.0.0"
 last_updated: "2025-01-25"
 scope: "system"
@@ -68,12 +68,12 @@ The following environment variables are guaranteed to exist and can be safely re
 OPENAI_API_KEY=<exists>
 
 # Database Configuration
-DATABASE_URL=postgresql://postgres:fiu_agents_dev@localhost:5432/fiu_agents
+DATABASE_URL=postgresql://<db_user>:<db_password>@localhost:5432/<db_name>
 DB_HOST=localhost
 DB_PORT=5432
-DB_NAME=fiu_agents
-DB_USER=postgres
-DB_PASSWORD=fiu_agents_dev
+DB_NAME=<db_name>
+DB_USER=<db_user>
+DB_PASSWORD=<db_password>
 ```
 
 - Code examples may assume these variables are present, but must never hard-code them.

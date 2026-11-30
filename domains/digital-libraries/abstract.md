@@ -215,10 +215,9 @@
 
 ### DIVA Case Study
 
-**Source:** Florida International University - Dataverse Development Environment  
+**Source:** a university library's Dataverse development environment  
 **Agent:** DIVA (Dataverse Intelligent Virtual Assistant)  
 **Duration:** 3+ months production operation  
-**Public Website:** https://dataversedev.fiu.edu/ai/
 
 **Key Innovations:**
 1. **Institutional Memory System** - Rules-as-memory (100% consistency)
@@ -460,7 +459,6 @@
 - Preservation principles: `preservation.md`
 
 **External Resources:**
-- DIVA Public Website: https://dataversedev.fiu.edu/ai/
 - Dataverse Project: https://dataverse.org/
 - FAIR Principles: https://www.go-fair.org/
 - DataCite Schema: https://schema.datacite.org/

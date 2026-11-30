@@ -137,7 +137,7 @@ Here's how to do emails...
 const { sendDivaEmail } = require('./diva_mailer.js');
 
 await sendDivaEmail({
-    to: 'user@fiu.edu',
+    to: 'user@example.org',
     subject: 'Test',
     body: 'This is a test email'
 });
@@ -145,7 +145,7 @@ await sendDivaEmail({
 
 Expected output:
 ```
-✅ Email sent successfully to user@fiu.edu
+✅ Email sent successfully to user@example.org
 ```
 
 ❌ BAD:
@@ -282,7 +282,7 @@ Email is configured in another document somewhere.
 **Request:**
 ```bash
 curl -H "X-Dataverse-key: $API_KEY" \
-     https://dataversedev.fiu.edu/api/datasets/123
+     https://dataverse.example.org/api/datasets/123
 ```
 
 **Response (200 OK):**

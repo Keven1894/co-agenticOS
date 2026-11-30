@@ -1,5 +1,5 @@
 ---
-title: "FIU GIS Agent Platform - AI Agent Rules"
+title: "GIS Agent Platform (university research lab) - AI Agent Rules"
 description: "Comprehensive AI rules for consistent, high-quality development"
 version: "1.0.0"
 last_updated: "2025-01-25"
@@ -8,7 +8,7 @@ priority: "high"
 tags: ["rules", "guidelines", "development", "documentation", "standards"]
 ---
 
-# FIU GIS Agent Platform - AI Agent Rules
+# GIS Agent Platform (university research lab) - AI Agent Rules
 
 ## 🚨 CRITICAL WARNING - ENVIRONMENT VARIABLES
 **⚠️ RED LINE RULE**: This project has a complete `.env` file managed by `scripts/manage_env.py`. Creating `.env` files is ABSOLUTELY FORBIDDEN. Always use `python scripts/manage_env.py` commands first.

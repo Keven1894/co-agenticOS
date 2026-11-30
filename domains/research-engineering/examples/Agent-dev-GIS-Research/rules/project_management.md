@@ -1,6 +1,6 @@
 ---
 title: "Project Management Rules"
-description: "Project coordination and task management principles for the FIU GIS Agent Platform"
+description: "Project coordination and task management principles for the GIS Agent Platform"
 version: "1.0.0"
 last_updated: "2025-01-25"
 scope: "project"

@@ -47,7 +47,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Domain abstract and core principles
   - Data processing rule
   - Project management rule
-  - **Complete GIS Agent Platform reference implementation** (FIU GIS research project)
+  - **Complete GIS Agent Platform reference implementation** (an academic GIS research group)
     - Modular rule system with priority management
     - Four-phase documentation lifecycle
     - Environment management and security

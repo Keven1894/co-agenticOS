@@ -230,7 +230,7 @@ This loop runs continuously — forming the "co-agentic flywheel."
 co-agenticOS is a **Rule & Template Framework** — not a codebase. You import its patterns into your own projects to build AI collaboration culture.
 
 ### Step 2: Study the Reference Example
-Start with the **FIU GIS Agent Platform** example:
+Start with the **GIS Agent Platform** example:
 ```bash
 # Explore the complete reference implementation
 domains/research-engineering/examples/Agent-dev-GIS-Research/

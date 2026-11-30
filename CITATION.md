@@ -619,7 +619,6 @@ If you create derivative works based on co-agenticOS:
 
 ### Author Information
 - **Name**: Boyuan (Keven) Guan
-- **Affiliation**: Florida International University (FIU)
 - **Email**: keven1894@gmail.com
 - **LinkedIn**: https://www.linkedin.com/in/boyuan-keven-guan/
 - **GitHub**: https://github.com/Keven1894

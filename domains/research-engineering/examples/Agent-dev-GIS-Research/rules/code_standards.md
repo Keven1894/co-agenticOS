@@ -1,6 +1,6 @@
 ---
 title: "Code Standards and Best Practices"
-description: "Code quality and formatting standards for the FIU GIS Agent Platform"
+description: "Code quality and formatting standards for the GIS Agent Platform"
 version: "1.0.0"
 last_updated: "2025-01-25"
 scope: "code"

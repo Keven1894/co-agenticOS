@@ -162,7 +162,7 @@ QUESTION: {question}
   
   "criticalFacts": [
     "⚠️ CRITICAL: Production uses localhost, NOT remote server",
-    "⚠️ dpantherdb04temp is mentioned but DEPRECATED"
+    "⚠️ legacy-db-host is mentioned but DEPRECATED"
   ],
   
   "ambiguities": [

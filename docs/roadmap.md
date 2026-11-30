@@ -39,7 +39,7 @@ co-agenticOS aims to become the **de facto cultural operating system** for human
 
 - [x] Core manifesto and cultural principles
 - [x] Four-layer framework architecture (core, domains, templates, examples)
-- [x] Research engineering domain with **FIU GIS Agent Platform** reference implementation
+- [x] Research engineering domain with **GIS Agent Platform** reference implementation
 - [x] Financial analysis domain with **Personal Tax Assistant** reference implementation
 - [x] Comprehensive template system (Rule, Plan, ADR, Summary)
 - [x] AI agent-friendly contribution system (.cursor/ rules for framework itself)
