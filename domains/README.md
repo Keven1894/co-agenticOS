@@ -239,20 +239,20 @@ Each domain has an `abstract.md` that defines:
 
 ### What Makes Them Special
 
-Both reference implementations are **real production systems** with **proven track records**:
+Both reference implementations are **real production systems**. The figures below are the operators' own reports, not results of a published evaluation:
 
 #### GIS Agent Platform (Research Engineering)
 - **Real**: production system of an academic GIS research group
-- **Proven**: Solved actual knowledge loss problem
+- **Reported**: addressed a real knowledge-loss problem
 - **Innovation**: Vector DB + PostgreSQL hybrid architecture
 - **Impact**: Eliminated months of training time
 - **Time**: ~2 weeks development for lasting institutional value
 
 #### Personal Tax Assistant (Financial Analysis)
 - **Real**: Personal tax filing system (2023-2025+)
-- **Proven**: 3+ years, zero security incidents
+- **Reported**: 3+ years, no security incidents reported by the operator
 - **Innovation**: LLM as universal PDF format adapter
-- **Impact**: 80% time reduction, 100% CPA acceptance
+- **Impact** (operator-reported): 80% time reduction, 100% CPA acceptance
 - **Quality**: Non-professional producing professional-quality reports
 
 ### Why Real Examples Matter

@@ -100,7 +100,7 @@ EVOLUTION CONTINUES ↻
 **DIVA (Dataverse):**
 - NOT: "Digital library template"
 - IS: "3-month operational experience in institutional repositories"
-- Innovation: Institutional memory system, 100% consistency, 87% token efficiency
+- Innovation: Institutional memory system (self-reported: 100% consistency, 87% token efficiency)
 
 **These are agent memoirs, not documentation templates.**
 
@@ -288,7 +288,7 @@ EVOLUTION CONTINUES ↻
 - 30-minute validation test
 - Proves knowledge transfer works
 
-**Evidence:**
+**Evidence** (self-reported by the DIVA team, not independently measured):
 - 3+ months production (DIVA)
 - 100% consistency
 - 9.2/10 satisfaction

@@ -4,7 +4,7 @@
 **Domain:** Digital Libraries & Institutional Repositories  
 **Source:** DIVA operational experience (3+ months production)  
 **Date:** November 12, 2025  
-**Evidence Quality:** Excellent (100% consistency validated)
+**Evidence Quality:** One production instance; the figures in this document are the operating team's own reports, not independently measured
 
 ---
 
@@ -295,7 +295,7 @@ You MUST follow all rules in .cursor/rules/
 
 **Novel Aspects:**
 1. **Rules-as-Memory Paradigm**: Using rule systems as persistent agent memory (not just configuration)
-2. **100% Consistency**: Perfect procedural adherence across 50+ sessions
+2. **Consistency** (self-reported): procedures followed across 50+ sessions
 3. **Zero Fine-Tuning**: Institutional knowledge without model retraining
 4. **Production Validation**: 3+ months real operational evidence
 

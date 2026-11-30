@@ -164,7 +164,7 @@ Core rules are **abstract** - they define universal principles that are **instan
 - **Operational**: 50% (Needs deployment patterns)
 
 ### Stability
-- **Manifesto**: Stable (v1.1.0 with 7 principles)
+- **Manifesto**: Stable (v1.2.0 with 7 principles)
 - **Workflow**: Stable (4-phase loop established)
 - **AI Routing**: Evolving (as AI models advance)
 - **Cursor Rules**: Evolving (as IDE features change)

@@ -60,7 +60,7 @@ By the time this process completes (3-5+ years), the AI technology landscape has
 ## 💡 The co-agenticOS Alternative: Decentralized Self-Regulation
 
 ### Core Philosophy
-**Bottom-up cultural norms evolve faster and enforce better than top-down laws.**
+**Bottom-up cultural norms evolve faster than top-down laws. Culture is where the norms come from; programs enforce them.**
 
 ### How It Works
 
@@ -90,12 +90,14 @@ Decentralized systems adapt faster:
 - **Technology shifts** → Community adapts in real-time
 - **No bureaucratic delay** → Direct implementation
 
-#### 4. Cultural Enforcement
-Culture enforces more effectively than law:
+#### 4. Culture Sets the Norms, Programs Enforce Them
+Culture decides what the rules should be and keeps people wanting to follow them:
 - **Peer pressure** - Community standards create expectations
 - **Reputation** - Violators face community consequences
 - **Self-interest** - Following rules leads to better outcomes
 - **Internalized values** - Culture becomes automatic, not mandated
+
+Culture alone does not stop a tired person or a confident agent from skipping a step. So the rules that matter are also written as **checks that can fail**: a test, a gate that refuses an action without a named approver, a runtime check. A rule that no test could ever falsify is an aspiration, not a control.
 
 ---
 
@@ -113,20 +115,22 @@ What if AI "goes wrong" or "runs away"? Top-down regulation won't save us becaus
 #### Layer 1: Transparency
 Every AI action is:
 - **Explainable** - We can understand what AI did and why
-- **Reversible** - We can undo AI actions
+- **Reversible, or gated if not** - We can undo it; if it cannot be undone (deleting data, publishing, writing to someone outside the team), an accountable human approves it before it happens
 - **Documented** - Complete audit trail exists
-- **Observable** - Human oversight at every step
+- **Observable** - Humans can see what agents did and step in; how closely they watch depends on the supervision level (Layer 2)
 
 **Protection**: Can't be surprised by AI actions we don't understand
 
-#### Layer 2: Human-in-the-Loop
-Co-agenticOS requires human validation:
-- **Critical decisions** - Human approval required
-- **Ambiguous situations** - Escalate to human judgment
-- **Novel scenarios** - Human review mandatory
-- **Quality gates** - Human validation checkpoints
+#### Layer 2: Supervision Levels
+Human involvement is set per agent, per task and per environment, not "at every step". Human-in-the-loop and human oversight are different levels:
+- **AI assistance** - the human does the work; the agent suggests
+- **Human-in-the-loop (HITL)** - the agent prepares; a human approves **before** the action takes effect
+- **Human oversight** - the agent acts; a human reviews **after**, with the power to veto and roll back
+- **Automated** - rules, audit logs and sampling; no human in each run
 
-**Protection**: Humans maintain ultimate control and judgment
+An agent moves up a level only with evidence that it is ready, and drops a level after an incident. Two kinds of work never move above HITL: actions that cannot be undone or that reach outside the team, and scientific judgment. Ambiguous or novel situations escalate to a human at any level.
+
+**Protection**: Humans keep control where it matters, without approving every keystroke
 
 #### Layer 3: Documentation as Safeguard
 Comprehensive documentation provides:
@@ -151,7 +155,7 @@ co-agenticOS practitioners voluntarily:
 - **Limit AI autonomy** - No unchecked AI decision-making
 - **Require transparency** - No black-box AI processes
 - **Demand explainability** - Must understand AI reasoning
-- **Maintain oversight** - Human review of AI actions
+- **Match supervision to risk** - HITL for actions that cannot be undone, oversight for the rest (Layer 2)
 
 **Protection**: Self-discipline prevents gradual loss of control
 
@@ -175,7 +179,7 @@ Every AI interaction governed by explicit, documented rules.
 #### 2. Transparent Operations
 Every AI-assisted action:
 - Documented in plan files
-- Executed with human oversight
+- Executed at the supervision level set for that agent and task (Layer 2)
 - Logged in sum-log files
 - Integrated into architecture documentation
 
@@ -189,12 +193,10 @@ No hidden AI behavior.
 
 No central authority dictating rules.
 
-#### 4. Measurable Accountability
-- **GIS Platform**: Zero knowledge loss incidents
-- **Tax Assistant**: Zero PII exposures in 3+ years
-- **Framework**: 100% transparent, auditable
-
-Concrete evidence of effectiveness.
+#### 4. Accountability Evidence, and Its Limits
+- **GIS Platform** and **Tax Assistant**: their operators report no knowledge-loss incidents and no PII exposures. These are self-reports, not results of a published evaluation, so they illustrate the approach; they do not prove it.
+- What does count as evidence: a stated rule, a check that could fail, and a record of how often it ran and what it caught.
+- Each governance principle in [`core/governance/`](../core/governance/README.md) states its **binding status**: how many independent systems implement it, and whether that has been measured.
 
 ---
 
@@ -269,7 +271,7 @@ We're doing for **AI collaboration culture** what open source did for **software
 **Response**: Not optimism—pragmatism. We acknowledge top-down regulation's limitations and build practical alternatives. We don't oppose regulation; we don't wait for it.
 
 ### "How do you enforce community standards?"
-**Response**: Through transparency, reputation, and self-interest. Following standards leads to better outcomes. Violating them becomes visible and costly (reputationally).
+**Response**: Through transparency, reputation, and self-interest. Following standards leads to better outcomes. Violating them becomes visible and costly (reputationally). And through checks: inside a project, the rules that matter are wired into tests, gates and review steps, so breaking them fails visibly instead of waiting for someone to notice.
 
 ---
 
@@ -285,7 +287,7 @@ We're doing for **AI collaboration culture** what open source did for **software
 - **Build culture** - Create shared expectations
 - **Share learnings** - Failures and successes both valuable
 - **Converge organically** - Let best practices emerge
-- **Enforce socially** - Reputation and peer pressure work
+- **Enforce socially and technically** - Reputation sets expectations; tests and gates catch what slips
 
 ### For Policymakers
 - **Support bottom-up** - Enable rather than dictate
@@ -299,7 +301,7 @@ We're doing for **AI collaboration culture** what open source did for **software
 
 **By 2030**, we envision:
 - Global community of 10,000+ practitioners following co-agenticOS principles
-- Self-regulation through shared culture as the primary AI safety mechanism
+- Self-regulation through shared culture, backed by checks that can fail, as a primary layer of AI safety
 - Top-down regulations informed by and supportive of bottom-up standards
 - Proof that decentralized governance can address AI risks effectively
 
