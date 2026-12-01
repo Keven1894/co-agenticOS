@@ -6,10 +6,12 @@
 [![Framework](https://img.shields.io/badge/Framework-Research--Roadmap-green)](https://github.com/Keven1894/Agentic-AI-Research-Roadmap)
 
 > **Part of the [Agentic-AI Engineering Framework](https://github.com/Keven1894/Agentic-AI-Research-Roadmap)**  
-> This repository implements the **runtime and behavioral rule system** proposed in the Agentic-AI Engineering Framework.  
+> This repository is the **governance strand** of the Agentic-AI Engineering Framework: its culture, governance principles and per-field domain packs.  
 > **Framework DOI**: [10.5281/zenodo.14279004](https://doi.org/10.5281/zenodo.14279004)
 
 ---
+
+**Version:** 1.1.0 (November 2026) · [Release notes](https://github.com/Keven1894/co-agenticOS/releases/tag/v1.1.0)
 
 **co-agenticOS** is a living operating system for human–AI collaboration in software development.  
 It defines the culture, workflows, and shared rituals that allow engineers and agents to co-create, iterate, and document software continuously.
@@ -23,16 +25,16 @@ It defines the culture, workflows, and shared rituals that allow engineers and a
 
 Four repos, four roles — split by *what they are* and by *agent lifecycle phase*:
 
-| Repo | Role | Lifecycle phase |
-|------|------|-----------------|
-| **co-agenticOS** (this repo) | Governance **spec** — culture, five governance principles every field inherits, and per-field domain packs | sets the rules |
-| [**AgentLoom**](https://github.com/Keven1894/AgentLoom) | Build **framework** — KG governance, validators, propose-review-accept, the execution mechanisms that enforce the principles, and a general skill set | **authoring time** (build & govern the agent) |
-| [**AgentLoom Runtime**](https://github.com/Keven1894/agentloom-runtime) | Runtime **library** — layered memory, graph-first retrieval, file→DB sync | **run time** (the deployed agent remembers & retrieves) |
-| [**ucgis-agentloom-2026-workshop**](https://github.com/Keven1894/ucgis-agentloom-2026-workshop) | A concrete **instance** — a worked, forkable example | a use of all of the above |
+| Repo | Role | Lifecycle phase | Current release |
+|------|------|-----------------|-----------------|
+| **co-agenticOS** (this repo) | Governance **spec** — culture, five governance principles every field inherits, and per-field domain packs | sets the rules | [v1.1.0](https://github.com/Keven1894/co-agenticOS/releases/tag/v1.1.0) |
+| [**AgentLoom**](https://github.com/Keven1894/AgentLoom) | Build **framework** — knowledge-graph governance, validators, propose-review-accept, the skill contract (`agentloom-skills`), a general skill set, and the specification of the execution mechanisms that enforce the principles | **authoring time** (build & govern the agent) | [v3.1.0](https://github.com/Keven1894/AgentLoom/releases/tag/v3.1.0) |
+| [**AgentLoom Runtime**](https://github.com/Keven1894/agentloom-runtime) | Runtime **library** — four-tier memory including cross-machine working-session memory, graph-first retrieval, file→DB sync, and effect gating | **run time** (the deployed agent remembers, retrieves and acts within its boundaries) | [v0.2.0](https://github.com/Keven1894/agentloom-runtime/releases/tag/v0.2.0) |
+| [**ucgis-agentloom-2026-workshop**](https://github.com/Keven1894/ucgis-agentloom-2026-workshop) | A concrete **instance** — a worked, forkable example built on the framework | a use of all of the above | — |
 
 > co-agenticOS sets the rules → AgentLoom is the framework you build and govern
 > an agent with (authoring time) → AgentLoom Runtime is the library the deployed
-> agent uses to remember and retrieve (run time) → the workshop repo is one
+> agent uses to remember, retrieve and act within its boundaries (run time) → the workshop repo is one
 > concrete instance that puts all of them to work.
 
 Theory and methodology lineage: [Agentic-AI Research Roadmap](https://github.com/Keven1894/Agentic-AI-Research-Roadmap).
