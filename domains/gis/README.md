@@ -15,8 +15,9 @@ running spatial analyses whose numbers feed decisions or publications.
 
 Out of scope: building GIS software (see the
 [GIS Agent Platform example](../research-engineering/examples/Agent-dev-GIS-Research/README.md)
-in research engineering), and map design for publication (to come, with the
-[scientific visualization](../scientific-visualization/README.md) pack).
+in research engineering), and map design for publication (the
+[scientific visualization](../scientific-visualization/README.md) pack's
+[publication map composition](../scientific-visualization/skills/publication-map-composition/SKILL.md)).
 
 ## Contents
 
