@@ -183,7 +183,7 @@ co-agenticOS/
 ├── domains/                      ← Domain packs (one field each)
 │   ├── gis/                      ← Geospatial collection and analysis
 │   ├── digital-libraries/        ← Repositories, RDM / FAIR publication (with the DIVA example)
-│   ├── scientific-visualization/ ← Figures and presentations (skeleton)
+│   ├── scientific-visualization/ ← Figures and presentations (seed: three skills)
 │   ├── general/                  ← Practices every field shares
 │   ├── research-engineering/     ← Research engineering (with the GIS Agent Platform example)
 │   └── financial-analysis/       ← Financial analysis (with the Personal Tax Assistant example)

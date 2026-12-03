@@ -8,6 +8,29 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- **`scientific-visualization` seeded** (status: seed · B0 · P0). It has three skills harvested from
+  one deployment:
+  - `figure-provenance-record`: the record that travels with every figure (sources with access dates
+    or versions, how it was made, substitutions, caption and methods text, outputs), and the exact
+    checks before release;
+  - `publication-map-composition`: a publication map in code (composition order, area mask, furniture,
+    typography rules, render-and-inspect, hand-over as a notebook);
+  - `results-presentation-prep`: a talk deck from an accepted paper (number audit, public names fixed
+    at the data source, one claim per slide in spoken words, the field's register, scripted builds,
+    hand-over to the presenter).
+
+### Changed
+- `scientific-visualization/governance.md` revised against the seed skills. Its additions, each marked
+  *(from practice)*:
+  - approval of substitutions and of claim-bearing slides;
+  - HITL for decks, one slide at a time;
+  - exact checks for base-layer licence and attribution, numbers traced to an audit, internal names,
+    and a generated diagram's required and forbidden text;
+  - render-and-inspect for layout;
+  - internal notes kept out of captions.
+- The `gis` pack points to `publication-map-composition` for map design.
+
 ## [1.1.0] - 2026-11-30
 
 ### 2026 framework update

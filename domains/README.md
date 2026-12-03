@@ -51,7 +51,7 @@ it has been confirmed outside the system it came from. To start a new pack, copy
 | [gis](gis/README.md) | Seed: two skills and a review rubric, from one deployment |
 | [digital-libraries](digital-libraries/README.md) | In use (DIVA); RDM / FAIR extension seeded from one deployment |
 | [general](general/README.md) | Seed: three cross-discipline practices |
-| [scientific-visualization](scientific-visualization/README.md) | Skeleton: governance only, skills pending |
+| [scientific-visualization](scientific-visualization/README.md) | Seed: three skills (figure provenance, publication maps, results talks), from one deployment |
 | research-engineering, financial-analysis | Original domains; not yet restructured as packs |
 
 ---
