@@ -9,7 +9,7 @@
 
 ## 🎯 What Was Done
 
-This update establishes **co-agenticOS** as the official **execution and governance layer** of the [Agentic-AI Engineering Framework](https://github.com/Keven1894/Agentic-AI-Research-Roadmap).
+This update establishes **co-agenticOS** as the official **execution and governance layer** of the [Agentic-AI Engineering Framework, now AgentLoom](https://github.com/Keven1894/AgentLoom).
 
 ---
 
@@ -20,7 +20,7 @@ This update establishes **co-agenticOS** as the official **execution and governa
 **Added**:
 - ✅ Three ecosystem badges at the top:
   - Part of Agentic-AI Ecosystem
-  - DOI badge (10.5281/zenodo.14279004)
+  - DOI badge (10.5281/zenodo.17561540)
   - Framework link badge
 - ✅ Relationship callout section explaining connection to parent framework
 - ✅ Ecosystem relationship table (Theory vs Execution layers)
@@ -127,9 +127,9 @@ This update establishes **co-agenticOS** as the official **execution and governa
 ## 🔗 Key URLs Referenced
 
 ### Framework Links
-- Repository: https://github.com/Keven1894/Agentic-AI-Research-Roadmap
-- DOI: https://doi.org/10.5281/zenodo.14279004
-- Zenodo: https://zenodo.org/records/14279004
+- Repository: https://github.com/Keven1894/AgentLoom
+- DOI: https://doi.org/10.5281/zenodo.17561540
+- Zenodo: https://zenodo.org/records/17561540
 
 ### co-agenticOS Links
 - Repository: https://github.com/Keven1894/co-agenticOS
@@ -142,9 +142,8 @@ This update establishes **co-agenticOS** as the official **execution and governa
 
 ### Framework (Parent)
 ```
-Guan, B. K. (2025). Agentic-AI Engineering: A Structured Framework for Context Management, 
-    Documentation Standards, and Intelligent Retrieval in LLM-Powered Systems (Version 1.0.0). 
-    Zenodo. https://doi.org/10.5281/zenodo.14279004
+Guan, B. K., Juhász, L., & Cui, W. (2026). AgentLoom: Executable Governance Framework
+    for Builder Agents [Software]. Zenodo. https://doi.org/10.5281/zenodo.17561540
 ```
 
 ### co-agenticOS (Implementation)
@@ -206,7 +205,7 @@ Guan, B. K. (2025). co-agenticOS: The Culture of AI-Involved Software Engineerin
 ```
 feat: integrate with Agentic-AI Engineering Framework ecosystem
 
-Major alignment with parent framework (DOI: 10.5281/zenodo.14279004)
+Major alignment with parent framework (DOI: 10.5281/zenodo.17561540)
 
 Changes:
 - Add ecosystem badges and relationship section to README

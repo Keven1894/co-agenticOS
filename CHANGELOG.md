@@ -8,6 +8,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-03
+
 ### Added
 - **`scientific-visualization` seeded** (status: seed · B0 · P0). It has three skills harvested from
   one deployment:
@@ -30,6 +32,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - render-and-inspect for layout;
   - internal notes kept out of captions.
 - The `gis` pack points to `publication-map-composition` for map design.
+- README ecosystem table: AgentLoom v3.5.0, agentloom-runtime v0.6.0.
+- `CITATION.cff` added, so archives and GitHub's "Cite this repository" read the metadata.
+
+### Fixed
+- **The framework DOI was wrong.** Since November 2025 the README, `CITATION.md` and the docs cited
+  `10.5281/zenodo.14279004` as the parent framework's DOI. That record is an unrelated article.
+  - The parent framework is AgentLoom (the repository formerly named Agentic-AI-Research-Roadmap).
+  - Every reference now points to AgentLoom's concept DOI `10.5281/zenodo.17561540`, and its
+    citation uses the current title and authors.
+  - The old entry above is left as it was written.
 
 ## [1.1.0] - 2026-11-30
 

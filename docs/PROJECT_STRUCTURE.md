@@ -3,8 +3,8 @@
 **Created by:** Boyuan (Keven) Guan  
 **Contact:** keven1894@gmail.com | [LinkedIn](https://www.linkedin.com/in/boyuan-keven-guan/)
 
-> **Part of the [Agentic-AI Engineering Framework](https://github.com/Keven1894/Agentic-AI-Research-Roadmap)**  
-> **Framework DOI**: [10.5281/zenodo.14279004](https://doi.org/10.5281/zenodo.14279004)
+> **Part of the [Agentic-AI Engineering Framework, now AgentLoom](https://github.com/Keven1894/AgentLoom)**  
+> **Framework DOI**: [10.5281/zenodo.17561540](https://doi.org/10.5281/zenodo.17561540)
 
 This document provides an overview of the co-agenticOS **Rule & Template Framework** structure.
 
