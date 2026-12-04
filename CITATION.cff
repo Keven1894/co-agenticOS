@@ -15,6 +15,11 @@ abstract: >
   for generality before publication.
 version: "1.2.0"
 date-released: 2026-12-03
+doi: 10.5281/zenodo.24815414
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24815413
+    description: Concept DOI (always the latest version)
 license: MIT
 repository-code: "https://github.com/Keven1894/co-agenticOS"
 keywords:
