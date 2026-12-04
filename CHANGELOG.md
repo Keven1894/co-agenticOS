@@ -8,6 +8,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- README ecosystem table: AgentLoom v3.5.2, agentloom-runtime v0.6.2, and the new
+  `agentloom-reference-instance` row.
+
 ### Added
 - **co-agenticOS is archived on Zenodo** from v1.2.0 on: version DOI `10.5281/zenodo.24815414`, concept DOI
   `10.5281/zenodo.24815413` (always the latest). `CITATION.cff`, `CITATION.md` and the README cite it.
