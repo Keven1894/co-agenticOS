@@ -22,14 +22,14 @@ co-agenticOS implements the runtime layer of the [Agentic-AI Engineering Framewo
 
 **APA**:
 ```
-Guan, B. K., Juhász, L., & Cui, W. (2026). AgentLoom: Executable Governance Framework
+Guan, B. K. (2026). AgentLoom: Executable Governance Framework
     for Builder Agents [Software]. Zenodo. https://doi.org/10.5281/zenodo.17561540
 ```
 
 **BibTeX**:
 ```bibtex
 @software{guan2026agentloom,
-  author       = {Guan, Boyuan (Keven) and Juh{\'a}sz, Levente and Cui, Wencong},
+  author       = {Guan, Boyuan (Keven)},
   title        = {AgentLoom: Executable Governance Framework for Builder Agents},
   year         = {2026},
   publisher    = {Zenodo},
@@ -48,7 +48,7 @@ When citing co-agenticOS, cite both the parent framework and this implementation
 
 **APA Style**:
 ```
-Guan, B. K., Juhász, L., & Cui, W. (2026). AgentLoom: Executable Governance Framework
+Guan, B. K. (2026). AgentLoom: Executable Governance Framework
     for Builder Agents [Software]. Zenodo. https://doi.org/10.5281/zenodo.17561540
 
 Guan, B. K. (2026). co-agenticOS: The Culture of AI-Involved Software Engineering 
