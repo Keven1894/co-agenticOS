@@ -1,17 +1,17 @@
 # co-agenticOS  
 ### The Culture of AI-Involved Software Engineering  
 
-[![Part of Agentic-AI Ecosystem](https://img.shields.io/badge/Ecosystem-Agentic--AI-blue)](https://github.com/Keven1894/Agentic-AI-Research-Roadmap)
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.14279004-blue)](https://doi.org/10.5281/zenodo.14279004)
-[![Framework](https://img.shields.io/badge/Framework-Research--Roadmap-green)](https://github.com/Keven1894/Agentic-AI-Research-Roadmap)
+[![Part of Agentic-AI Ecosystem](https://img.shields.io/badge/Ecosystem-Agentic--AI-blue)](https://github.com/Keven1894/AgentLoom)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.17561540-blue)](https://doi.org/10.5281/zenodo.17561540)
+[![Framework](https://img.shields.io/badge/Framework-Research--Roadmap-green)](https://github.com/Keven1894/AgentLoom)
 
-> **Part of the [Agentic-AI Engineering Framework](https://github.com/Keven1894/Agentic-AI-Research-Roadmap)**  
+> **Part of the [Agentic-AI Engineering Framework, now AgentLoom](https://github.com/Keven1894/AgentLoom)**  
 > This repository is the **governance strand** of the Agentic-AI Engineering Framework: its culture, governance principles and per-field domain packs.  
-> **Framework DOI**: [10.5281/zenodo.14279004](https://doi.org/10.5281/zenodo.14279004)
+> **Framework DOI** (AgentLoom, all versions): [10.5281/zenodo.17561540](https://doi.org/10.5281/zenodo.17561540)
 
 ---
 
-**Version:** 1.1.0 (November 2026) · [Release notes](https://github.com/Keven1894/co-agenticOS/releases/tag/v1.1.0)
+**Version:** 1.2.0 (December 2026) · [Release notes](https://github.com/Keven1894/co-agenticOS/releases/tag/v1.2.0)
 
 **co-agenticOS** is a living operating system for human–AI collaboration in software development.  
 It defines the culture, workflows, and shared rituals that allow engineers and agents to co-create, iterate, and document software continuously.
@@ -27,9 +27,9 @@ Four repos, four roles — split by *what they are* and by *agent lifecycle phas
 
 | Repo | Role | Lifecycle phase | Current release |
 |------|------|-----------------|-----------------|
-| **co-agenticOS** (this repo) | Governance **spec** — culture, five governance principles every field inherits, and per-field domain packs | sets the rules | [v1.1.0](https://github.com/Keven1894/co-agenticOS/releases/tag/v1.1.0) |
-| [**AgentLoom**](https://github.com/Keven1894/AgentLoom) | Build **framework** — knowledge-graph governance, validators, propose-review-accept, the skill contract (`agentloom-skills`), a general skill set, and the specification of the execution mechanisms that enforce the principles | **authoring time** (build & govern the agent) | [v3.2.0](https://github.com/Keven1894/AgentLoom/releases/tag/v3.2.0) |
-| [**AgentLoom Runtime**](https://github.com/Keven1894/agentloom-runtime) | Runtime **library** — four-tier memory including cross-machine working-session memory, graph-first retrieval, file→DB sync, and effect gating | **run time** (the deployed agent remembers, retrieves and acts within its boundaries) | [v0.3.0](https://github.com/Keven1894/agentloom-runtime/releases/tag/v0.3.0) |
+| **co-agenticOS** (this repo) | Governance **spec** — culture, five governance principles every field inherits, and per-field domain packs | sets the rules | [v1.2.0](https://github.com/Keven1894/co-agenticOS/releases/tag/v1.2.0) |
+| [**AgentLoom**](https://github.com/Keven1894/AgentLoom) | Build **framework** — knowledge-graph governance, validators, propose-review-accept, the skill contract (`agentloom-skills`), a general skill set, and the specification of the execution mechanisms that enforce the principles | **authoring time** (build & govern the agent) | [v3.5.0](https://github.com/Keven1894/AgentLoom/releases/tag/v3.5.0) |
+| [**AgentLoom Runtime**](https://github.com/Keven1894/agentloom-runtime) | Runtime **library** — four-tier memory including cross-machine working-session memory, graph-first retrieval, file→DB sync, and effect gating | **run time** (the deployed agent remembers, retrieves and acts within its boundaries) | [v0.6.0](https://github.com/Keven1894/agentloom-runtime/releases/tag/v0.6.0) |
 | [**ucgis-agentloom-2026-workshop**](https://github.com/Keven1894/ucgis-agentloom-2026-workshop) | A concrete **instance** — a worked, forkable example built on the framework | a use of all of the above | — |
 
 > co-agenticOS sets the rules → AgentLoom is the framework you build and govern
@@ -37,7 +37,7 @@ Four repos, four roles — split by *what they are* and by *agent lifecycle phas
 > agent uses to remember, retrieve and act within its boundaries (run time) → the workshop repo is one
 > concrete instance that puts all of them to work.
 
-Theory and methodology lineage: [Agentic-AI Research Roadmap](https://github.com/Keven1894/Agentic-AI-Research-Roadmap).
+Theory and methodology lineage: [Agentic-AI Research Roadmap](https://github.com/Keven1894/AgentLoom).
 
 ---
 
@@ -72,9 +72,8 @@ instead — co-agenticOS sets the *rules culture* those tools implement.
 **Framework Citation**:
 
 ```
-Guan, B. K. (2025). Agentic-AI Engineering: A Structured Framework for Context Management, 
-    Documentation Standards, and Intelligent Retrieval in LLM-Powered Systems (Version 1.0.0). 
-    Zenodo. https://doi.org/10.5281/zenodo.14279004
+Guan, B. K., Juhász, L., & Cui, W. (2026). AgentLoom: Executable Governance Framework
+    for Builder Agents [Software]. Zenodo. https://doi.org/10.5281/zenodo.17561540
 ```
 
 ---
@@ -330,7 +329,7 @@ MIT License — open and remixable.
 ### Quick Citation (APA)
 ```
 Guan, B. K. (2026). co-agenticOS: The Culture of AI-Involved Software Engineering 
-    (Version 1.1.0) [Software framework]. GitHub. 
+    (Version 1.2.0) [Software framework]. GitHub. 
     https://github.com/Keven1894/co-agenticOS
 ```
 
@@ -339,8 +338,8 @@ Guan, B. K. (2026). co-agenticOS: The Culture of AI-Involved Software Engineerin
 ## 🌐 Learn More
 
 ### Parent Framework
-- [Agentic-AI Engineering Framework](https://github.com/Keven1894/Agentic-AI-Research-Roadmap) - Theoretical foundation and methodology
-- [Framework DOI: 10.5281/zenodo.14279004](https://doi.org/10.5281/zenodo.14279004) - Permanent academic reference
+- [Agentic-AI Engineering Framework, now AgentLoom](https://github.com/Keven1894/AgentLoom) - Theoretical foundation and methodology
+- [Framework DOI: 10.5281/zenodo.17561540](https://doi.org/10.5281/zenodo.17561540) - Permanent academic reference
 - [Ecosystem Integration Guide](docs/ecosystem-integration.md) - How co-agenticOS fits into the broader framework
 
 ### co-agenticOS Documentation

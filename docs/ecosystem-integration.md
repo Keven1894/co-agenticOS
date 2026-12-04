@@ -14,7 +14,7 @@ The **Agentic-AI Ecosystem** consists of multiple interconnected repositories, e
 ```
 ┌─────────────────────────────────────────────────────────┐
 │     Agentic-AI Engineering Framework (Theory Layer)     │
-│  DOI: 10.5281/zenodo.14279004                          │
+│  DOI: 10.5281/zenodo.17561540                          │
 │  Defines: Methodology, Context, Documentation,          │
 │           Indexing, RAG, Fine-tuning                    │
 └──────────────────────┬──────────────────────────────────┘
@@ -41,8 +41,8 @@ The **Agentic-AI Ecosystem** consists of multiple interconnected repositories, e
 
 ### 1. Agentic-AI Engineering Framework (Parent)
 
-**Repository**: [Agentic-AI-Research-Roadmap](https://github.com/Keven1894/Agentic-AI-Research-Roadmap)  
-**DOI**: [10.5281/zenodo.14279004](https://doi.org/10.5281/zenodo.14279004)
+**Repository**: [Agentic-AI-Research-Roadmap](https://github.com/Keven1894/AgentLoom)  
+**DOI**: [10.5281/zenodo.17561540](https://doi.org/10.5281/zenodo.17561540)
 
 **Role**: 🎓 **Theoretical & Methodological Foundation**
 
@@ -134,9 +134,8 @@ Domain Applications (Practice)
 When discussing theoretical foundations:
 
 ```
-Guan, B. K. (2025). Agentic-AI Engineering: A Structured Framework for Context Management, 
-    Documentation Standards, and Intelligent Retrieval in LLM-Powered Systems (Version 1.0.0). 
-    Zenodo. https://doi.org/10.5281/zenodo.14279004
+Guan, B. K., Juhász, L., & Cui, W. (2026). AgentLoom: Executable Governance Framework
+    for Builder Agents [Software]. Zenodo. https://doi.org/10.5281/zenodo.17561540
 ```
 
 #### Citing co-agenticOS (Implementation)
@@ -226,7 +225,7 @@ Timeline          Framework                      co-agenticOS
 
 **What**: Theoretical contributions, methodology improvements, research findings
 
-**Where**: [Agentic-AI-Research-Roadmap](https://github.com/Keven1894/Agentic-AI-Research-Roadmap)
+**Where**: [Agentic-AI-Research-Roadmap](https://github.com/Keven1894/AgentLoom)
 
 **How**: 
 - Submit issues for theoretical discussions
@@ -387,8 +386,8 @@ docs.agentic-ai.org/
 - [Roadmap](roadmap.md) - Future plans
 
 ### In Parent Framework
-- [Framework README](https://github.com/Keven1894/Agentic-AI-Research-Roadmap#readme) - Framework overview
-- [Framework DOI](https://doi.org/10.5281/zenodo.14279004) - Permanent reference
+- [Framework README](https://github.com/Keven1894/AgentLoom#readme) - Framework overview
+- [Framework DOI](https://doi.org/10.5281/zenodo.17561540) - Permanent reference
 - Research papers and methodology guides
 
 ---

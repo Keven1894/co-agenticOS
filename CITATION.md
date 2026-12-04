@@ -9,35 +9,31 @@
 
 > **Part of the Agentic-AI Engineering Framework**  
 > When citing co-agenticOS, please also cite the parent framework:  
-> **Framework DOI**: [10.5281/zenodo.14279004](https://doi.org/10.5281/zenodo.14279004)
+> **Framework DOI** (AgentLoom, all versions): [10.5281/zenodo.17561540](https://doi.org/10.5281/zenodo.17561540)
 
 ---
 
 ## 🔗 Citing the Parent Framework
 
-co-agenticOS implements the runtime layer of the [Agentic-AI Engineering Framework](https://github.com/Keven1894/Agentic-AI-Research-Roadmap). When using co-agenticOS in academic work, **cite both** the framework and this implementation:
+co-agenticOS implements the runtime layer of the [Agentic-AI Engineering Framework, now AgentLoom](https://github.com/Keven1894/AgentLoom). When using co-agenticOS in academic work, **cite both** the framework and this implementation:
 
 ### Framework Citation (Required)
 
 **APA**:
 ```
-Guan, B. K. (2025). Agentic-AI Engineering: A Structured Framework for Context Management, 
-    Documentation Standards, and Intelligent Retrieval in LLM-Powered Systems (Version 1.0.0). 
-    Zenodo. https://doi.org/10.5281/zenodo.14279004
+Guan, B. K., Juhász, L., & Cui, W. (2026). AgentLoom: Executable Governance Framework
+    for Builder Agents [Software]. Zenodo. https://doi.org/10.5281/zenodo.17561540
 ```
 
 **BibTeX**:
 ```bibtex
-@software{guan2025agenticai,
-  author       = {Guan, Boyuan Keven},
-  title        = {{Agentic-AI Engineering: A Structured Framework for Context Management, 
-                   Documentation Standards, and Intelligent Retrieval in LLM-Powered Systems}},
-  month        = nov,
-  year         = 2025,
+@software{guan2026agentloom,
+  author       = {Guan, Boyuan (Keven) and Juh{\'a}sz, Levente and Cui, Wencong},
+  title        = {AgentLoom: Executable Governance Framework for Builder Agents},
+  year         = {2026},
   publisher    = {Zenodo},
-  version      = {1.0.0},
-  doi          = {10.5281/zenodo.14279004},
-  url          = {https://doi.org/10.5281/zenodo.14279004}
+  doi          = {10.5281/zenodo.17561540},
+  url          = {https://github.com/Keven1894/AgentLoom}
 }
 ```
 
@@ -51,12 +47,11 @@ When citing co-agenticOS, cite both the parent framework and this implementation
 
 **APA Style**:
 ```
-Guan, B. K. (2025). Agentic-AI Engineering: A Structured Framework for Context Management, 
-    Documentation Standards, and Intelligent Retrieval in LLM-Powered Systems (Version 1.0.0). 
-    Zenodo. https://doi.org/10.5281/zenodo.14279004
+Guan, B. K., Juhász, L., & Cui, W. (2026). AgentLoom: Executable Governance Framework
+    for Builder Agents [Software]. Zenodo. https://doi.org/10.5281/zenodo.17561540
 
 Guan, B. K. (2026). co-agenticOS: The Culture of AI-Involved Software Engineering 
-    (Version 1.1.0) [Software framework]. GitHub. 
+    (Version 1.2.0) [Software framework]. GitHub. 
     https://github.com/Keven1894/co-agenticOS
 ```
 
@@ -65,7 +60,7 @@ Guan, B. K. (2026). co-agenticOS: The Culture of AI-Involved Software Engineerin
 ### APA (7th Edition)
 ```
 Guan, B. K. (2026). co-agenticOS: The Culture of AI-Involved Software Engineering 
-    (Version 1.1.0) [Software framework]. Implementation of Agentic-AI Engineering Framework. 
+    (Version 1.2.0) [Software framework]. Implementation of Agentic-AI Engineering Framework. 
     GitHub. https://github.com/Keven1894/co-agenticOS
 ```
 
@@ -78,7 +73,7 @@ B. K. Guan, "co-agenticOS: The Culture of AI-Involved Software Engineering,"
 ### MLA (9th Edition)
 ```
 Guan, Boyuan Keven. co-agenticOS: The Culture of AI-Involved Software Engineering. 
-    Version 1.1.0, GitHub, 2026, github.com/Keven1894/co-agenticOS.
+    Version 1.2.0, GitHub, 2026, github.com/Keven1894/co-agenticOS.
 ```
 
 ### Chicago (17th Edition)
@@ -96,7 +91,7 @@ Guan, Boyuan Keven. 2026. "co-agenticOS: The Culture of AI-Involved Software Eng
   publisher = {GitHub},
   journal = {GitHub repository},
   howpublished = {\url{https://github.com/Keven1894/co-agenticOS}},
-  version = {1.1.0},
+  version = {1.2.0},
   note = {A Rule \& Template Framework for human-AI collaboration in software development}
 }
 ```
@@ -108,28 +103,28 @@ Guan, Boyuan Keven. 2026. "co-agenticOS: The Culture of AI-Involved Software Eng
 ### Citing the Manifesto
 ```
 Guan, B. K. (2026). The co-agenticOS Manifesto: The Culture of AI-Involved 
-    Software Engineering. In co-agenticOS (Version 1.1.0). GitHub. 
+    Software Engineering. In co-agenticOS (Version 1.2.0). GitHub. 
     https://github.com/Keven1894/co-agenticOS/blob/main/core/manifesto/00-principles.md
 ```
 
 ### Citing Specific Domain Rules
 ```
 Guan, B. K. (2026). Research Engineering Domain Rules. In co-agenticOS 
-    (Version 1.1.0). GitHub. 
+    (Version 1.2.0). GitHub. 
     https://github.com/Keven1894/co-agenticOS/blob/main/domains/research-engineering/
 ```
 
 ### Citing the GIS Agent Platform Example
 ```
 Guan, B. K. (2026). GIS Agent Platform: A reference implementation for research 
-    engineering workflows. In co-agenticOS (Version 1.1.0). GitHub. 
+    engineering workflows. In co-agenticOS (Version 1.2.0). GitHub. 
     https://github.com/Keven1894/co-agenticOS/tree/main/domains/research-engineering/examples/Agent-dev-GIS-Research
 ```
 
 ### Citing the Personal Tax Assistant Example
 ```
 Guan, B. K. (2026). Personal Tax Assistant: AI-powered tax processing with PII 
-    protection. In co-agenticOS (Version 1.1.0). GitHub. 
+    protection. In co-agenticOS (Version 1.2.0). GitHub. 
     https://github.com/Keven1894/co-agenticOS/tree/main/domains/financial-analysis/examples/Personal-Tax-Assistant
 ```
 
@@ -364,7 +359,7 @@ A complete citation should include:
 - **Author**: Boyuan (Keven) Guan
 - **Year**: 2025
 - **Title**: co-agenticOS: The Culture of AI-Involved Software Engineering
-- **Version**: 1.1.0 (or current version)
+- **Version**: 1.2.0 (or current version)
 - **Publisher**: GitHub
 - **URL**: https://github.com/Keven1894/co-agenticOS
 - **License**: MIT License

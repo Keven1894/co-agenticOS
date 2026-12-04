@@ -2,17 +2,17 @@
 ### Future Vision and Development Plans
 
 **Last Updated:** November 30, 2026  
-**Current Version:** 1.1.0 (November 2026)  
+**Current Version:** 1.2.0 (December 2026)  
 **Maintained by:** Boyuan (Keven) Guan
 
-> **Part of the [Agentic-AI Engineering Framework](https://github.com/Keven1894/Agentic-AI-Research-Roadmap)**  
-> **Framework DOI**: [10.5281/zenodo.14279004](https://doi.org/10.5281/zenodo.14279004)
+> **Part of the [Agentic-AI Engineering Framework, now AgentLoom](https://github.com/Keven1894/AgentLoom)**  
+> **Framework DOI**: [10.5281/zenodo.17561540](https://doi.org/10.5281/zenodo.17561540)
 
 ---
 
 ## 🔗 Coordination with Parent Framework
 
-This roadmap is coordinated with the [Agentic-AI Engineering Framework](https://github.com/Keven1894/Agentic-AI-Research-Roadmap) development timeline:
+This roadmap is coordinated with the [Agentic-AI Engineering Framework, now AgentLoom](https://github.com/Keven1894/AgentLoom) development timeline:
 
 | Timeline | Framework (Theory) | co-agenticOS (Implementation) |
 |----------|-------------------|------------------------------|
@@ -92,12 +92,21 @@ happened in 2026; the plans that did not happen are kept underneath as a record.
 **Release**: **1.1.0** (additive: new principles, packs and templates; the manifesto keeps its own
 version, 1.2.0).
 
+- **Scientific-visualization pack seeded** (December 2026): figure provenance records,
+  publication maps and results talks, harvested from the same deployment; the pack's governance
+  revised against them.
+- **Citation corrected** (December 2026): the "framework DOI" cited since November 2025 belonged to
+  an unrelated record. The parent framework is AgentLoom (formerly Agentic-AI-Research-Roadmap),
+  concept DOI 10.5281/zenodo.17561540.
+
+**Release**: **1.2.0** (additive: three seed skills, revised pack governance, corrected citations).
+
 ### Next
 
 - **Second implementations** of each governance principle. Every principle is currently below the
   bar for "established practice" (an independent second implementation, or adoption in two other
   fields); reports from other teams are the most valuable contribution.
-- **Seed skills** for the scientific-visualization pack.
+- **A second team** running the scientific-visualization seed skills on its own figures.
 - **Restructure** research engineering and financial analysis as domain packs.
 - **New packs** as instances mature: environmental science, public health, computer science.
 - **A first published service descriptor** using the governance fields, in an external descriptor
