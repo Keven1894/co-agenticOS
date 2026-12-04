@@ -134,7 +134,7 @@ Domain Applications (Practice)
 When discussing theoretical foundations:
 
 ```
-Guan, B. K., Juhász, L., & Cui, W. (2026). AgentLoom: Executable Governance Framework
+Guan, B. K. (2026). AgentLoom: Executable Governance Framework
     for Builder Agents [Software]. Zenodo. https://doi.org/10.5281/zenodo.17561540
 ```
 
