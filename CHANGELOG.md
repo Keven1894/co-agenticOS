@@ -8,6 +8,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- **co-agenticOS is archived on Zenodo** from v1.2.0 on: version DOI `10.5281/zenodo.24815414`, concept DOI
+  `10.5281/zenodo.24815413` (always the latest). `CITATION.cff`, `CITATION.md` and the README cite it.
+  v1.1.0 and earlier were released before the archive was connected and have no DOI.
+
 ## [1.2.0] - 2026-12-03
 
 ### Added

@@ -4,6 +4,7 @@
 **Project**: co-agenticOS - The Culture of AI-Involved Software Engineering  
 **Author**: Boyuan (Keven) Guan  
 **Repository**: https://github.com/Keven1894/co-agenticOS  
+**DOI**: [10.5281/zenodo.24815413](https://doi.org/10.5281/zenodo.24815413) (all versions); v1.2.0: [10.5281/zenodo.24815414](https://doi.org/10.5281/zenodo.24815414)  
 **License**: MIT License  
 **Year**: 2025
 
@@ -51,8 +52,8 @@ Guan, B. K., Juhász, L., & Cui, W. (2026). AgentLoom: Executable Governance Fra
     for Builder Agents [Software]. Zenodo. https://doi.org/10.5281/zenodo.17561540
 
 Guan, B. K. (2026). co-agenticOS: The Culture of AI-Involved Software Engineering 
-    (Version 1.2.0) [Software framework]. GitHub. 
-    https://github.com/Keven1894/co-agenticOS
+    (Version 1.2.0) [Software framework]. Zenodo. 
+    https://doi.org/10.5281/zenodo.24815414
 ```
 
 ### co-agenticOS Only (If focusing on implementation)
@@ -60,26 +61,25 @@ Guan, B. K. (2026). co-agenticOS: The Culture of AI-Involved Software Engineerin
 ### APA (7th Edition)
 ```
 Guan, B. K. (2026). co-agenticOS: The Culture of AI-Involved Software Engineering 
-    (Version 1.2.0) [Software framework]. Implementation of Agentic-AI Engineering Framework. 
-    GitHub. https://github.com/Keven1894/co-agenticOS
+    (Version 1.2.0) [Software framework]. Zenodo. https://doi.org/10.5281/zenodo.24815414
 ```
 
 ### IEEE
 ```
 B. K. Guan, "co-agenticOS: The Culture of AI-Involved Software Engineering," 
-    GitHub repository, 2026. [Online]. Available: https://github.com/Keven1894/co-agenticOS
+    Version 1.2.0, Zenodo, 2026, doi: 10.5281/zenodo.24815414.
 ```
 
 ### MLA (9th Edition)
 ```
 Guan, Boyuan Keven. co-agenticOS: The Culture of AI-Involved Software Engineering. 
-    Version 1.2.0, GitHub, 2026, github.com/Keven1894/co-agenticOS.
+    Version 1.2.0, Zenodo, 2026, https://doi.org/10.5281/zenodo.24815414.
 ```
 
 ### Chicago (17th Edition)
 ```
 Guan, Boyuan Keven. 2026. "co-agenticOS: The Culture of AI-Involved Software Engineering." 
-    GitHub. https://github.com/Keven1894/co-agenticOS.
+    Version 1.2.0. Zenodo. https://doi.org/10.5281/zenodo.24815414.
 ```
 
 ### BibTeX
@@ -88,8 +88,8 @@ Guan, Boyuan Keven. 2026. "co-agenticOS: The Culture of AI-Involved Software Eng
   author = {Guan, Boyuan Keven},
   title = {co-agenticOS: The Culture of AI-Involved Software Engineering},
   year = {2026},
-  publisher = {GitHub},
-  journal = {GitHub repository},
+  publisher = {Zenodo},
+  doi = {10.5281/zenodo.24815414},
   howpublished = {\url{https://github.com/Keven1894/co-agenticOS}},
   version = {1.2.0},
   note = {A Rule \& Template Framework for human-AI collaboration in software development}

@@ -2,11 +2,13 @@
 ### The Culture of AI-Involved Software Engineering  
 
 [![Part of Agentic-AI Ecosystem](https://img.shields.io/badge/Ecosystem-Agentic--AI-blue)](https://github.com/Keven1894/AgentLoom)
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.17561540-blue)](https://doi.org/10.5281/zenodo.17561540)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24815413.svg)](https://doi.org/10.5281/zenodo.24815413)
+[![Framework DOI](https://img.shields.io/badge/Framework%20DOI-10.5281%2Fzenodo.17561540-blue)](https://doi.org/10.5281/zenodo.17561540)
 [![Framework](https://img.shields.io/badge/Framework-Research--Roadmap-green)](https://github.com/Keven1894/AgentLoom)
 
 > **Part of the [Agentic-AI Engineering Framework, now AgentLoom](https://github.com/Keven1894/AgentLoom)**  
 > This repository is the **governance strand** of the Agentic-AI Engineering Framework: its culture, governance principles and per-field domain packs.  
+> **co-agenticOS DOI**: [10.5281/zenodo.24815413](https://doi.org/10.5281/zenodo.24815413) (all versions; v1.2.0: [10.5281/zenodo.24815414](https://doi.org/10.5281/zenodo.24815414))  
 > **Framework DOI** (AgentLoom, all versions): [10.5281/zenodo.17561540](https://doi.org/10.5281/zenodo.17561540)
 
 ---
@@ -329,8 +331,8 @@ MIT License — open and remixable.
 ### Quick Citation (APA)
 ```
 Guan, B. K. (2026). co-agenticOS: The Culture of AI-Involved Software Engineering 
-    (Version 1.2.0) [Software framework]. GitHub. 
-    https://github.com/Keven1894/co-agenticOS
+    (Version 1.2.0) [Software framework]. Zenodo. 
+    https://doi.org/10.5281/zenodo.24815414
 ```
 
 ---
