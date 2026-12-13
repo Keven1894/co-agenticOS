@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Changed
-- README ecosystem table: AgentLoom v3.5.2, agentloom-runtime v0.6.2, and the new
+- README ecosystem table: AgentLoom v3.9.1, agentloom-runtime v0.8.1, and the new
   `agentloom-reference-instance` row.
 
 ### Added
