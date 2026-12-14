@@ -16,6 +16,14 @@ The list is kept short on purpose. A principle belongs here only if it holds in 
 | 4 | [Fail direction follows recoverability](04-fail-direction.md) | Advisors fail open; authorities fail closed |
 | 5 | [Source authority](05-source-authority.md) | Live state is read, not searched; when sources disagree, a fixed precedence applies and the disagreement is shown |
 
+### Candidates gathering independent evidence
+
+Candidate rules live under `candidates/` until they have independent adoption evidence and review:
+
+| Candidate | One line | Status |
+|---|---|---|
+| [Handoff and review integrity](candidates/06-handoff-and-review-integrity.md) | Separate progress handoff from file backup, preserve conflict evidence, gate capture/outbound calls independently, and publish reviewed catalogs atomically | B0 / P0 (candidate) |
+
 ---
 
 ## How each principle is written
