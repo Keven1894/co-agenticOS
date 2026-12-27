@@ -8,14 +8,29 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-### Changed
-- README ecosystem table: AgentLoom v3.9.1, agentloom-runtime v0.8.1, and the new
-  `agentloom-reference-instance` row.
+## [1.3.0] - 2026-12-27
 
 ### Added
+- **Team messaging in the `general` pack** (#11; seed · B0 · P0): the skill `team-messaging`, the rule
+  `complete-message-check` and the page `team-messaging-model`. An agent reports "nothing new" only after a check of every
+  thread, in both directions and every status, and sends nothing before the person approves the text.
+- **Sharing labels in the `general` pack** (#12; seed · B0 · P0): the skill `sharing-labels`, the rule
+  `share-only-on-their-word` and the page `sharing-model`. Items start private; the owner sees what would be shared, and with
+  whom, before saying yes, and can take it back at any time.
+- Both skills call `agentloom-team` (agentloom-runtime 0.12.0 or later) and need a team service with shared cloud memory. They
+  come from a second deployment and were sent with `agentloom exchange`: checked for private content, rewritten and reviewed by
+  models of different vendors, and approved by a named person.
+- **Candidate rule: handoff and review integrity** (#10, `core/governance/candidates/`; B0 · P0). A progress handoff is not a
+  file backup; concurrent handoffs keep both sides' evidence; summary, archive, external processing and sharing are separate
+  gates; reviewed knowledge is published as one release. It is not an inherited principle yet.
 - **co-agenticOS is archived on Zenodo** from v1.2.0 on: version DOI `10.5281/zenodo.24815414`, concept DOI
   `10.5281/zenodo.24815413` (always the latest). `CITATION.cff`, `CITATION.md` and the README cite it.
   v1.1.0 and earlier were released before the archive was connected and have no DOI.
+
+### Changed
+- README ecosystem table: AgentLoom v3.11.0, agentloom-runtime v0.12.0, and the new
+  `agentloom-reference-instance` row.
+- Citations use the concept DOI, which always leads to the latest version.
 
 ## [1.2.0] - 2026-12-03
 

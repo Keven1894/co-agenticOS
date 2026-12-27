@@ -34,7 +34,10 @@ domains/
 │   └── README.md, governance.md
 └── general/                      ← Practices every field shares
     ├── README.md, governance.md
-    └── skills/                   ← Notify a person and their agent, cite the source, stakeholder update
+    ├── skills/                   ← Notify a person and their agent, cite the source, stakeholder update,
+    │                               team messaging, sharing labels
+    ├── behaviors/                ← Complete message check, share only on the owner's word
+    └── knowledge/                ← How messages and sharing labels work
 ```
 
 ### Domain packs (2026)
@@ -50,7 +53,7 @@ it has been confirmed outside the system it came from. To start a new pack, copy
 |---|---|
 | [gis](gis/README.md) | Seed: two skills and a review rubric, from one deployment |
 | [digital-libraries](digital-libraries/README.md) | In use (DIVA); RDM / FAIR extension seeded from one deployment |
-| [general](general/README.md) | Seed: three cross-discipline practices |
+| [general](general/README.md) | Seed: five cross-discipline practices, from two deployments |
 | [scientific-visualization](scientific-visualization/README.md) | Seed: three skills (figure provenance, publication maps, results talks), from one deployment |
 | research-engineering, financial-analysis | Original domains; not yet restructured as packs |
 
@@ -188,7 +191,7 @@ What type of project are you working on?
 ├─ Figures and presentations?
 │  └─ Use: scientific-visualization/ (skeleton)
 │
-├─ Practices every team shares (notices, stakeholder updates)?
+├─ Practices every team shares (notices, team messages, sharing, stakeholder updates)?
 │  └─ Use: general/
 │
 ├─ General Software Development?

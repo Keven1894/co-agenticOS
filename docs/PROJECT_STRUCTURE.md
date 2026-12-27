@@ -84,7 +84,7 @@ co-agenticOS/
 │   ├── gis/                                  # README, governance, skills/, evaluation/
 │   ├── digital-libraries/                    # README, governance, abstract, skills/, evaluation/, examples/dataverse-diva/
 │   ├── scientific-visualization/             # README, governance (skeleton)
-│   ├── general/                              # README, governance, skills/
+│   ├── general/                              # README, governance, skills/, behaviors/, knowledge/
 │   ├── research-engineering/                 # abstract, data-processing, project-management, examples/Agent-dev-GIS-Research/
 │   └── financial-analysis/                   # abstract, tax-data-processing, examples/Personal-Tax-Assistant/
 ├── templates/
