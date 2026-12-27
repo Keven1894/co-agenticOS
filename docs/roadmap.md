@@ -2,7 +2,7 @@
 ### Future Vision and Development Plans
 
 **Last Updated:** December 27, 2026  
-**Current Version:** 1.3.0 (December 2026)  
+**Current Version:** 1.4.0 (December 2026)  
 **Maintained by:** Boyuan (Keven) Guan
 
 > **Part of the [Agentic-AI Engineering Framework, now AgentLoom](https://github.com/Keven1894/AgentLoom)**  
@@ -107,6 +107,10 @@ version, 1.2.0).
   `core/governance/candidates/` until others confirm it.
 
 **Release**: **1.3.0** (additive: two seed skills with their rules and knowledge, one candidate rule).
+
+- **General pack extended** (December 2026) with the rule to tell the team when work is finished.
+
+**Release**: **1.4.0** (additive: one seed rule).
 
 ### Next
 
