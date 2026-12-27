@@ -45,3 +45,6 @@ stakeholder update is a written manual procedure.
 | [skills/team-messaging](skills/team-messaging/SKILL.md) | Use this skill at the start of a session, when the person asks about team messages or replies, or when they ask you to reply or follow up. |
 | [behaviors/complete-message-check](behaviors/complete-message-check.md) | An open-only list can hide replies and make it look as if a teammate is still waiting. |
 | [knowledge/team-messaging-model](knowledge/team-messaging-model.md) | A reply can close its thread. |
+| [skills/sharing-labels](skills/sharing-labels/SKILL.md) | Share knowledge and plans the person owns in the team's cloud memory, revoke access, and check who can read what. |
+| [behaviors/share-only-on-their-word](behaviors/share-only-on-their-word.md) | Everyone must be able to tell whether an item is private, shared with a person or group, or company-wide. |
+| [knowledge/sharing-model](knowledge/sharing-model.md) | The four labels define who can read an item in cloud memory. |
