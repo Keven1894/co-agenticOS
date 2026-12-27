@@ -32,6 +32,7 @@ evaluation, model selection, software-engineering practice). Those live in the
 | [behaviors/share-only-on-their-word](behaviors/share-only-on-their-word.md) | Rule: an item stays private until its owner has seen what would be shared, and with whom, and said yes |
 | [knowledge/team-messaging-model](knowledge/team-messaging-model.md) | What is stored for a message, what each status means, and what a check does not cover |
 | [knowledge/sharing-model](knowledge/sharing-model.md) | The four labels, which content can be shared, and what a label does not protect |
+| [behaviors/tell-team-when-finished](behaviors/tell-team-when-finished.md) | A teammate may miss finished work if it is only published or logged. |
 
 ## Inherited principles
 
