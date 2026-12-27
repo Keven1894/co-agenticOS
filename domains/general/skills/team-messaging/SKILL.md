@@ -1,6 +1,6 @@
 ---
 name: team-messaging
-description: Use this skill at the start of a session, when the person asks about team messages or replies, or when they ask you to reply or follow up. For a new assignment or announcement, use notify-person-and-agent.
+description: Use this skill at the start of a session, when a batch of work is finished, when the person asks about team messages or replies, or when they ask you to reply or follow up. For a new assignment or announcement, use notify-person-and-agent.
 metadata:
   pack: general
   status: seed
@@ -36,6 +36,10 @@ Rule: [complete-message-check](../../behaviors/complete-message-check.md).
 5. **Draft** a reply if needed and show it to the person. Send only after they approve the text.
 6. **Send.** For an existing thread, use `reply <message_id> --body "..."`. For a new subject, use [notify-person-and-agent](../notify-person-and-agent/SKILL.md).
 7. **Close with care.** Use `--status resolved` only when neither side has work left. Put anything the teammate must act on in an open thread.
+
+## When a batch of work is finished
+
+Before you stop, check whether the work concerns a teammate (rule: [tell-team-when-finished](../../behaviors/tell-team-when-finished.md)). If it does, draft the message, show it to the person, and send it after they approve.
 
 ## Common mistakes
 
