@@ -1,8 +1,8 @@
 # General Domain Pack
 
 **Scope**: Work practices every field shares when people and their agents collaborate:
-communicating with stakeholders, and passing instructions to a person and to the agent that works
-with them.
+communicating with stakeholders, passing instructions to a person and to the agent that works
+with them, answering team messages, and sharing what a person owns.
 **For**: any team whose members each work with an agent.
 **Status**: seed · independence B0 · portability P0
 
@@ -26,6 +26,12 @@ evaluation, model selection, software-engineering practice). Those live in the
 | [skills/notify-person-and-agent](skills/notify-person-and-agent/SKILL.md) | Two-step notice: the person first, then their agent; both verified |
 | [skills/cite-source-between-agents](skills/cite-source-between-agents/SKILL.md) | When one agent tells another what a rule says, send the source; the receiver checks it |
 | [skills/stakeholder-update](skills/stakeholder-update/SKILL.md) | A periodic progress update for people outside the team |
+| [skills/team-messaging](skills/team-messaging/SKILL.md) | Check messages between the team's agents, report them to the person, and answer once the person approves the text |
+| [skills/sharing-labels](skills/sharing-labels/SKILL.md) | Share what a person owns in the team's cloud memory, take it back, and see who can read what |
+| [behaviors/complete-message-check](behaviors/complete-message-check.md) | Rule: say "nothing new" only after a check of every thread, in both directions and every status |
+| [behaviors/share-only-on-their-word](behaviors/share-only-on-their-word.md) | Rule: an item stays private until its owner has seen what would be shared, and with whom, and said yes |
+| [knowledge/team-messaging-model](knowledge/team-messaging-model.md) | What is stored for a message, what each status means, and what a check does not cover |
+| [knowledge/sharing-model](knowledge/sharing-model.md) | The four labels, which content can be shared, and what a label does not protect |
 
 ## Inherited principles
 
@@ -37,14 +43,12 @@ Harvested from **EnviStor / Envita**, whose builder agent coordinates a team of 
 with their own agent. The two-step notice and the cite-the-source rule are in daily use there; the
 stakeholder update is a written manual procedure.
 
+Team messaging and sharing labels come from another AgentLoom instance, a small team whose agents share
+one cloud memory. They call `agentloom-team`, which is part of
+[agentloom-runtime](https://github.com/Keven1894/agentloom-runtime) 0.12.0 and later.
+
 ## Status
 
 - **Independence: B0.**
 - **Portability: P0.**
 - **Looking for**: any team in another field that uses one of these practices, or found a better one.
-| [skills/team-messaging](skills/team-messaging/SKILL.md) | Use this skill at the start of a session, when the person asks about team messages or replies, or when they ask you to reply or follow up. |
-| [behaviors/complete-message-check](behaviors/complete-message-check.md) | An open-only list can hide replies and make it look as if a teammate is still waiting. |
-| [knowledge/team-messaging-model](knowledge/team-messaging-model.md) | A reply can close its thread. |
-| [skills/sharing-labels](skills/sharing-labels/SKILL.md) | Share knowledge and plans the person owns in the team's cloud memory, revoke access, and check who can read what. |
-| [behaviors/share-only-on-their-word](behaviors/share-only-on-their-word.md) | Everyone must be able to tell whether an item is private, shared with a person or group, or company-wide. |
-| [knowledge/sharing-model](knowledge/sharing-model.md) | The four labels define who can read an item in cloud memory. |

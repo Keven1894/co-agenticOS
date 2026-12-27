@@ -1,8 +1,8 @@
 # co-agenticOS Roadmap
 ### Future Vision and Development Plans
 
-**Last Updated:** November 30, 2026  
-**Current Version:** 1.2.0 (December 2026)  
+**Last Updated:** December 27, 2026  
+**Current Version:** 1.3.0 (December 2026)  
 **Maintained by:** Boyuan (Keven) Guan
 
 > **Part of the [Agentic-AI Engineering Framework, now AgentLoom](https://github.com/Keven1894/AgentLoom)**  
@@ -100,6 +100,13 @@ version, 1.2.0).
   concept DOI 10.5281/zenodo.17561540.
 
 **Release**: **1.2.0** (additive: three seed skills, revised pack governance, corrected citations).
+
+- **General pack extended** (December 2026) with team messaging and sharing labels, from a second
+  deployment. They are the first pages sent with `agentloom exchange`.
+- **First candidate rule** (December 2026): handoff and review integrity, kept under
+  `core/governance/candidates/` until others confirm it.
+
+**Release**: **1.3.0** (additive: two seed skills with their rules and knowledge, one candidate rule).
 
 ### Next
 
