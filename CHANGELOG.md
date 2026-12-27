@@ -8,6 +8,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.4.0] - 2026-12-27
+
+### Added
+- **Rule: tell the team when work is finished** (#14, `general` pack; seed · B0 · P0). Publishing work is not a message: when
+  a batch of work that concerns a teammate is finished, the agent drafts a message in the same session, and sends it once the
+  owner approves the text. The skill `team-messaging` now also applies at that moment. Sent with `agentloom exchange` and
+  approved by a named person.
+
+### Changed
+- README ecosystem table: AgentLoom v3.11.1.
+
 ## [1.3.0] - 2026-12-27
 
 ### Added
