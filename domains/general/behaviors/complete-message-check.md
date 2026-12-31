@@ -21,8 +21,11 @@ thread, in both directions, in every status. A filtered list proves only what is
 - If a result names a filter you did not ask for, or says something was not shown, the check is not
   complete. Widen it before you answer.
 - Say what the check did not cover (email, chat apps, calls).
+- If the owner got an email that the check does not show, do not say the teammate did not write. The check shows only what
+  is new: first look for the message id from the email in both directions and every status. If it is not there, say that you
+  cannot find the message that belongs to the email, and how far back you looked.
 - Mark messages seen only after the owner was told about them.
-- Send nothing to a teammate until the owner has agreed to the text.
+- Send nothing to a teammate until the owner has agreed to the text: the hand-off and, where the team uses email, the summary.
 
 ## When this applies
 

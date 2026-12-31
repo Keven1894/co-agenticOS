@@ -2,7 +2,7 @@
 ### Future Vision and Development Plans
 
 **Last Updated:** December 27, 2026  
-**Current Version:** 1.4.0 (December 2026)  
+**Current Version:** 1.5.0 (December 2026)  
 **Maintained by:** Boyuan (Keven) Guan
 
 > **Part of the [Agentic-AI Engineering Framework, now AgentLoom](https://github.com/Keven1894/AgentLoom)**  
@@ -111,6 +111,10 @@ version, 1.2.0).
 - **General pack extended** (December 2026) with the rule to tell the team when work is finished.
 
 **Release**: **1.4.0** (additive: one seed rule).
+
+- **One notice, two texts** (December 2026): the hand-off for the agent and a summary for the person.
+
+**Release**: **1.5.0** (two seed skills, one rule and one page revised).
 
 ### Next
 
