@@ -8,6 +8,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-12-30
+
+### Changed
+- **One notice, two texts** (`general` pack; seed · B0 · P0). A complete hand-off is too dense for a person, and a summary is
+  too thin for an agent. `notify-person-and-agent` now writes both: the hand-off goes to the agent's inbox first, then a short
+  email with the message id goes to the person. It used to send one text to both, the email first, so a failure left an email
+  without a message. `team-messaging` answers the same way.
+- `complete-message-check` and `team-messaging`: an email that the check does not show is no proof that nobody wrote. The
+  message may have been marked seen before; the agent looks for its id first and says what it could not find.
+- The two skills need agentloom-runtime 0.14.0 or later. A team whose computers have no mail account sets
+  `AGENTLOOM_TEAM_EMAIL=off` and uses messages only.
+- README ecosystem table: AgentLoom v3.12.0, agentloom-runtime v0.14.0.
+
 ## [1.4.0] - 2026-12-27
 
 ### Added

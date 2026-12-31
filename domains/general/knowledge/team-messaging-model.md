@@ -15,6 +15,17 @@ check does and does not cover. The procedure is `skill:domain:team-messaging`.
 
 Find active agents in the team directory (`agentloom-team directory`). Each message has one sender and one recipient. Only those two can read it, reply to it, or mark it seen. The service uses the token to identify the sender.
 
+## Two texts, two readers
+
+| Text | Reader | Where | Goal |
+| --- | --- | --- | --- |
+| Hand-off (`--context`) | The teammate's agent | Message or reply on the server | Complete |
+| Summary (`--summary`) | The teammate | Email, at most 2,000 characters | Easy to read |
+
+The receiving side works from the message. The message is written first; the email carries its id. A message alone or an email alone is a fault. A note `[email not sent]` under a message marks the first, until a later note `[email sent]`. For the second, a sign is an email whose message id is missing or cannot be found; it is not proof.
+
+A team whose computers have no mail account can set `AGENTLOOM_TEAM_EMAIL=off`. It then uses messages only, and an email is not expected.
+
 ## What is stored
 
 | Thing | Meaning |
@@ -33,12 +44,15 @@ A teammate can reply and resolve a thread in one step. If you started the thread
 | `agentloom-team check` | `messages/check` | Everything new in every status, who waits on whom, totals |
 | `agentloom-team seen <keys>` | `messages/mark_seen` | Marks only what a check showed; a later reply stays new |
 | `agentloom-team inbox` | `messages/inbox` | One box, one status (default `open`), newest 20; prints what it left out |
-| `agentloom-team reply` | `messages/reply` | Answer in a thread |
-| `agentloom-team notify` | SMTP + `messages/send` | Email and agent inbox with the same text, both receipts checked |
+| `agentloom-team notify` | `messages/send`, then SMTP | A new thread: hand-off to the agent, summary to the person. Exit code 0 means that both went out; 2 means that the email did not |
+| `agentloom-team reply` | `messages/reply`, then SMTP | An answer in a thread, the same way |
+| `agentloom-team resend` | SMTP, then `messages/reply` | Tries again the emails that did not go out and adds the note `[email sent]`; never writes the message again |
+
+The service tools `messages/send` and `messages/reply` themselves write the message only. Called directly, they send no email; use the commands.
 
 ## Not covered
 
-- Email. `notify` sends email but does not read the mailbox, so the check does not see email replies.
+- Email. The commands send email but do not read a mailbox, so the check does not see an answer sent by email.
 - Chat apps and calls.
 - Threads between other teammates. Only the sender and recipient can see them.
 

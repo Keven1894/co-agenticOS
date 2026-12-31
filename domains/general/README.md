@@ -23,7 +23,7 @@ evaluation, model selection, software-engineering practice). Those live in the
 | File | What it is |
 |---|---|
 | [governance.md](governance.md) | Gates and supervision defaults for communication |
-| [skills/notify-person-and-agent](skills/notify-person-and-agent/SKILL.md) | Two-step notice: the person first, then their agent; both verified |
+| [skills/notify-person-and-agent](skills/notify-person-and-agent/SKILL.md) | One notice, two texts: the complete hand-off for the agent, then a short email summary for the person |
 | [skills/cite-source-between-agents](skills/cite-source-between-agents/SKILL.md) | When one agent tells another what a rule says, send the source; the receiver checks it |
 | [skills/stakeholder-update](skills/stakeholder-update/SKILL.md) | A periodic progress update for people outside the team |
 | [skills/team-messaging](skills/team-messaging/SKILL.md) | Check messages between the team's agents, report them to the person, and answer once the person approves the text |
@@ -41,12 +41,13 @@ Everything in the [core governance principles](../../core/governance/README.md) 
 ## Reference agent
 
 Harvested from **EnviStor / Envita**, whose builder agent coordinates a team of people who each work
-with their own agent. The two-step notice and the cite-the-source rule are in daily use there; the
+with their own agent. A notice in two steps and the cite-the-source rule are in daily use there; the
 stakeholder update is a written manual procedure.
 
 Team messaging and sharing labels come from another AgentLoom instance, a small team whose agents share
 one cloud memory. They call `agentloom-team`, which is part of
-[agentloom-runtime](https://github.com/Keven1894/agentloom-runtime) 0.12.0 and later.
+[agentloom-runtime](https://github.com/Keven1894/agentloom-runtime) 0.12.0 and later. A notice in two texts, the hand-off and
+the summary, comes from there too and needs 0.14.0.
 
 ## Status
 
